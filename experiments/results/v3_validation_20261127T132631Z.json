@@ -1,0 +1,775 @@
+{
+ "period": "validation",
+ "utc": "20261127T132631Z",
+ "data": {
+  "SPX": {
+   "sha256": "9e4e46a53bd6b1e09db633655e02f74c82901b7f851b16c16f4756a3196543d2",
+   "rows": 2511,
+   "name": "US 500",
+   "first": "2016-11-29",
+   "last": "2026-11-25"
+  },
+  "NDX": {
+   "sha256": "663b340ae3760e15e9a3c831ebb596fbede3d02c11d479dfce70680de985ac61",
+   "rows": 2512,
+   "name": "US Tech 100",
+   "first": "2016-11-29",
+   "last": "2026-11-25"
+  },
+  "RUT": {
+   "sha256": "a190e3d6fd27eb64df7cfd2449ef0239cdbdd64940c4258521bab6aab9a3f4a2",
+   "rows": 2360,
+   "name": "US 2000",
+   "first": "2017-07-10",
+   "last": "2026-11-25"
+  },
+  "BUK100P": {
+   "sha256": "beab89210556a4823084de26ea3c204b1baafd1c4cfeb6898a9a9bd24e80c62a",
+   "rows": 640,
+   "name": "UK 100",
+   "first": "2024-04-09",
+   "last": "2026-11-26"
+  },
+  "BDE40P": {
+   "sha256": "b37d4affd8e49fede698fa14e16653190a3c4cb25fc678a794fbcf443d00c24e",
+   "rows": 642,
+   "name": "Germany 40",
+   "first": "2024-04-09",
+   "last": "2026-11-26"
+  },
+  "BEZ50P": {
+   "sha256": "58c7c122263f56de5a57c140abbf145fdaa3cfba202339246cb198426152b30f",
+   "rows": 646,
+   "name": "Eurozone 50",
+   "first": "2024-04-09",
+   "last": "2026-11-26"
+  },
+  "US2Y": {
+   "sha256": "2437982e2855f152260f421bf238bd06999040afd93832bcae9baa8d0ed660e9",
+   "rows": 2516,
+   "name": "2-Year Treasury Futures",
+   "first": "2016-11-29",
+   "last": "2026-11-24"
+  },
+  "US5Y": {
+   "sha256": "d5e4424e538fdf72a300d32ef44d0c9d96fecc89611b4ee4fda503641e1e7179",
+   "rows": 2516,
+   "name": "5-Year Treasury Futures",
+   "first": "2016-11-29",
+   "last": "2026-11-24"
+  },
+  "US10Y": {
+   "sha256": "874f58e2f4e67766a2d5f56a791f29aabedf1b5441769a742309bb38c77c27ae",
+   "rows": 2516,
+   "name": "10-Year Treasury Futures",
+   "first": "2016-11-29",
+   "last": "2026-11-24"
+  },
+  "US30Y": {
+   "sha256": "251799b9dd94b413a4600b6a3e0a13a2a075afb9e2f69947a788624b82464f0d",
+   "rows": 2516,
+   "name": "30-Year Treasury Futures",
+   "first": "2016-11-29",
+   "last": "2026-11-24"
+  },
+  "EUR_USD": {
+   "sha256": "c441e789108ecbf133e6e6ba1c3fb436d599a264b9a54a426bcbc434acd2e92b",
+   "rows": 2595,
+   "name": "EUR/USD",
+   "first": "2016-11-29",
+   "last": "2026-11-27"
+  },
+  "GBP_USD": {
+   "sha256": "c75f4c34f6b8fb1aa0d6fef72e3d0eef31838ffddbd6cd096d7fe4b4ce00e869",
+   "rows": 2595,
+   "name": "GBP/USD",
+   "first": "2016-11-29",
+   "last": "2026-11-27"
+  },
+  "XAU/USD": {
+   "sha256": "cb1933cc4b0b4c53ec6c619e11a3e3ed80e7ae9f453723068a284e85af2d8286",
+   "rows": 2569,
+   "name": "Gold",
+   "first": "2016-11-29",
+   "last": "2026-11-24"
+  },
+  "XAG/USD": {
+   "sha256": "f7882e8df9d901401de85c917173c0454c0ac6111f4cf8be79240e009f60c2db",
+   "rows": 2458,
+   "name": "Silver",
+   "first": "2016-12-05",
+   "last": "2026-11-24"
+  },
+  "XCU/USD": {
+   "sha256": "084c8c034e128026d53421832f0ad50c2b96b1589d739e195c2c9fc1ccb63c54",
+   "rows": 2361,
+   "name": "Copper",
+   "first": "2016-11-29",
+   "last": "2026-11-24"
+  },
+  "XPT/USD": {
+   "sha256": "4cdd46732be38a146480168b1992548e9f1de3d3f8bdcc2773011d298b60106f",
+   "rows": 1309,
+   "name": "Platinum",
+   "first": "2021-11-01",
+   "last": "2026-11-24"
+  },
+  "BCO/USD": {
+   "sha256": "e18a3bfff108d126c03bb83668e2a9dfc598988065930847d7800daeb5844f5e",
+   "rows": 2473,
+   "name": "Brent Crude Oil",
+   "first": "2016-11-29",
+   "last": "2026-11-24"
+  },
+  "WTICO/USD": {
+   "sha256": "a1ac741cdafe5e09f1c864ebb881f33d07f7ea305cd33d5882c76894f3d6b92a",
+   "rows": 2535,
+   "name": "WTI Crude Oil",
+   "first": "2016-11-29",
+   "last": "2026-11-24"
+  },
+  "NATGAS/USD": {
+   "sha256": "173b2ea28c6c97951eb43eeef65501a931272dd2e94f7613399d0d0ad1f297eb",
+   "rows": 2192,
+   "name": "Natural Gas",
+   "first": "2016-11-29",
+   "last": "2026-11-24"
+  },
+  "CORN/USD": {
+   "sha256": "732b19ea7ecaa770d6d563da8f9eb3b0ff0e0ab81717a49fa061efd8a1274ffe",
+   "rows": 34,
+   "name": "Corn",
+   "first": "2026-10-08",
+   "last": "2026-11-24"
+  },
+  "WHEAT/USD": {
+   "sha256": "7f52ec94181c498ea94cedcc86efb235768f695a6601cd4560fbe1a61a6a60d7",
+   "rows": 34,
+   "name": "Wheat",
+   "first": "2026-10-08",
+   "last": "2026-11-24"
+  },
+  "SOYBN/USD": {
+   "sha256": "724f9add71582830a924fd1fd663e4f8a3c6ba5bcafa107fe69c7ae39698386f",
+   "rows": 2176,
+   "name": "Soybeans",
+   "first": "2017-12-01",
+   "last": "2026-11-24"
+  },
+  "SUGAR/USD": {
+   "sha256": "6667ba79146eec142a37c133c7bb61240db0ce8aac2952a866d0e85eb5af9086",
+   "rows": 8,
+   "name": "Raw Sugar",
+   "first": "2026-10-07",
+   "last": "2026-10-16"
+  },
+  "BTCUSDT": {
+   "sha256": "3b1511b159bee3d338984dcf834047989908289be6e72a42a9ed912487d6cc77",
+   "rows": 3389,
+   "name": "Bitcoin",
+   "first": "2017-08-17",
+   "last": "2026-11-26"
+  },
+  "ETHUSDT": {
+   "sha256": "3797d5561b169c4f44ef60f42120d3bcd56888ce032e713e123deb41720284b9",
+   "rows": 3389,
+   "name": "Ethereum",
+   "first": "2017-08-17",
+   "last": "2026-11-26"
+  },
+  "USD_JPY": {
+   "sha256": "7308a9eec0081d4cc9612f75c35132043e6466ced8c8166a6bbf0565149b4841",
+   "rows": 2592,
+   "name": "USDJPY (MT5 demo D1)",
+   "first": "2016-11-29",
+   "last": "2026-11-27"
+  },
+  "AUD_USD": {
+   "sha256": "f13090cc42202fa8f0c0484f8fd77a9c1d18331574cb8fa833f75a6849cc3256",
+   "rows": 2592,
+   "name": "AUDUSD (MT5 demo D1)",
+   "first": "2016-11-29",
+   "last": "2026-11-27"
+  },
+  "USD_CAD": {
+   "sha256": "2eafe1c4c5f58312fdbcc335eae241b0a766d08bf3affb536dfcf3f4e12dce2d",
+   "rows": 2592,
+   "name": "USDCAD (MT5 demo D1)",
+   "first": "2016-11-29",
+   "last": "2026-11-27"
+  }
+ },
+ "code": {
+  "bekos/macro/data.py": "8281816df8761ff5",
+  "bekos/macro/signals.py": "1980d8336dc6f1df",
+  "bekos/macro/portfolio.py": "88c95df56c077a80",
+  "bekos/macro/report.py": "df2041eb7c34c1d5",
+  "tools/run_v2.py": "af025dd372339714",
+  "bekos/macro/financing.py": "7bb4313b885b54e0",
+  "tools/run_v3.py": "b537db1ad6818224"
+ },
+ "candidate": "T4_blend",
+ "gates": {
+  "series": {
+   "SPX": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 2.301,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [
+     [
+      "2020-03-04",
+      0.0414
+     ],
+     [
+      "2020-03-10",
+      0.0517
+     ],
+     [
+      "2020-03-12",
+      -0.1037
+     ],
+     [
+      "2020-03-13",
+      0.0908
+     ],
+     [
+      "2020-03-17",
+      0.0641
+     ]
+    ],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "NDX": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 2.301,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [
+     [
+      "2020-03-12",
+      -0.0983
+     ],
+     [
+      "2020-03-13",
+      0.0911
+     ]
+    ],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "RUT": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 2.277,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [
+     [
+      "2020-03-13",
+      0.0754
+     ],
+     [
+      "2020-03-17",
+      0.0867
+     ]
+    ],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "US2Y": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 2.247,
+    "alive_at_horizon": true,
+    "roll_days": [
+     "2017-03-01",
+     "2017-05-31",
+     "2017-08-31",
+     "2017-12-01",
+     "2018-02-28",
+     "2018-05-31",
+     "2018-08-30",
+     "2018-12-03",
+     "2019-02-28",
+     "2019-05-31",
+     "2019-08-30",
+     "2019-11-29",
+     "2020-02-28",
+     "2020-05-29",
+     "2020-08-31",
+     "2021-02-26",
+     "2021-05-28",
+     "2021-08-31",
+     "2021-11-29",
+     "2022-02-25",
+     "2022-05-31",
+     "2022-08-29",
+     "2022-11-29",
+     "2023-02-27",
+     "2023-05-30",
+     "2023-08-30",
+     "2023-11-29"
+    ],
+    "bad_prints": [
+     [
+      "2020-03-09",
+      0.0033
+     ],
+     [
+      "2021-02-25",
+      -0.0008
+     ]
+    ],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "US5Y": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 2.247,
+    "alive_at_horizon": true,
+    "roll_days": [
+     "2017-03-01",
+     "2017-06-01",
+     "2017-08-29",
+     "2017-11-30",
+     "2018-02-28",
+     "2018-05-29",
+     "2018-08-31",
+     "2018-12-03",
+     "2019-02-28",
+     "2019-05-31",
+     "2019-08-29",
+     "2019-11-29",
+     "2020-02-28",
+     "2020-05-29",
+     "2020-08-31",
+     "2020-11-30",
+     "2021-02-26",
+     "2021-05-28",
+     "2021-08-31",
+     "2021-11-29",
+     "2022-02-25",
+     "2022-05-31",
+     "2022-08-29",
+     "2022-11-29",
+     "2023-02-28",
+     "2023-05-30",
+     "2023-08-30",
+     "2023-11-29"
+    ],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "US10Y": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 2.247,
+    "alive_at_horizon": true,
+    "roll_days": [
+     "2017-03-01",
+     "2017-06-01",
+     "2017-08-31",
+     "2017-12-01",
+     "2018-03-01",
+     "2018-05-29",
+     "2018-09-04",
+     "2018-12-03",
+     "2019-02-28",
+     "2019-05-31",
+     "2019-08-29",
+     "2019-11-29",
+     "2020-02-28",
+     "2020-05-29",
+     "2020-08-31",
+     "2020-11-30",
+     "2021-02-26",
+     "2021-05-28",
+     "2021-08-31",
+     "2021-11-29",
+     "2022-02-28",
+     "2022-05-31",
+     "2022-08-30",
+     "2022-11-29",
+     "2023-02-28",
+     "2023-05-30",
+     "2023-08-30",
+     "2023-11-29"
+    ],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "US30Y": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 2.247,
+    "alive_at_horizon": true,
+    "roll_days": [
+     "2017-03-01",
+     "2017-06-01",
+     "2017-08-29",
+     "2017-11-30",
+     "2018-03-01",
+     "2018-05-29",
+     "2018-09-04",
+     "2018-12-03",
+     "2019-02-28",
+     "2019-05-31",
+     "2019-08-30",
+     "2019-12-02",
+     "2020-02-28",
+     "2020-05-29",
+     "2020-08-31",
+     "2020-11-30",
+     "2021-02-26",
+     "2021-05-28",
+     "2021-08-31",
+     "2021-11-29",
+     "2022-02-28",
+     "2022-05-31",
+     "2022-08-31",
+     "2022-11-29",
+     "2023-02-28",
+     "2023-05-30",
+     "2023-08-30"
+    ],
+    "bad_prints": [
+     [
+      "2020-03-09",
+      0.0356
+     ]
+    ],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "EUR_USD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 0.0,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "GBP_USD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 0.0,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "XAU/USD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 0.0,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "XAG/USD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 6.26,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [
+     [
+      "2021-02-01",
+      0.0768
+     ]
+    ],
+    "ohlc_bad_pct": 0.0,
+    "kept": false,
+    "reasons": [
+     "coverage: 6.26% days missing"
+    ]
+   },
+   "XCU/USD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 8.219,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": false,
+    "reasons": [
+     "coverage: 8.219% days missing"
+    ]
+   },
+   "XPT/USD": {
+    "starts_before_2017_12_01": false,
+    "missing_pct": 0.0,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": false,
+    "reasons": [
+     "coverage: starts on/after 2017-12-01"
+    ]
+   },
+   "BCO/USD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 2.356,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "WTICO/USD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 2.082,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "NATGAS/USD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 17.792,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": false,
+    "reasons": [
+     "coverage: 17.792% days missing"
+    ]
+   },
+   "SOYBN/USD": {
+    "starts_before_2017_12_01": false,
+    "missing_pct": 3.642,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": false,
+    "reasons": [
+     "coverage: starts on/after 2017-12-01",
+     "coverage: 3.642% days missing"
+    ]
+   },
+   "BTCUSDT": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 0.0,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "ETHUSDT": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 0.0,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [
+     [
+      "2022-11-09",
+      -0.191
+     ]
+    ],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "USD_JPY": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 0.0,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [
+     [
+      "2020-03-09",
+      0.0285
+     ],
+     [
+      "2020-03-16",
+      0.0198
+     ]
+    ],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "AUD_USD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 0.0,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "USD_CAD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 0.0,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   }
+  },
+  "summary": {
+   "n_kept": 17,
+   "n_classes": 6,
+   "by_class": {
+    "equity": [
+     "SPX",
+     "NDX",
+     "RUT"
+    ],
+    "bond": [
+     "US2Y",
+     "US5Y",
+     "US10Y",
+     "US30Y"
+    ],
+    "fx": [
+     "EUR_USD",
+     "GBP_USD",
+     "USD_JPY",
+     "AUD_USD",
+     "USD_CAD"
+    ],
+    "metal": [
+     "XAU/USD"
+    ],
+    "energy": [
+     "BCO/USD",
+     "WTICO/USD"
+    ],
+    "crypto": [
+     "BTCUSDT",
+     "ETHUSDT"
+    ]
+   },
+   "passes": true
+  }
+ },
+ "universe": [
+  "AUD_USD",
+  "BCO/USD",
+  "BTCUSDT",
+  "ETHUSDT",
+  "EUR_USD",
+  "GBP_USD",
+  "NDX",
+  "RUT",
+  "SPX",
+  "US10Y",
+  "US2Y",
+  "US30Y",
+  "US5Y",
+  "USD_CAD",
+  "USD_JPY",
+  "WTICO/USD",
+  "XAU/USD"
+ ],
+ "results": {
+  "long_only": {
+   "start": "2022-01-01",
+   "end": "2023-12-31",
+   "days": 730,
+   "ann_return": -0.0375,
+   "ann_vol": 0.0574,
+   "sharpe": -0.638,
+   "sortino": -0.909,
+   "max_dd": 0.1276,
+   "max_dd_days": 663,
+   "yearly": {
+    "2022": -0.1023,
+    "2023": 0.0321
+   },
+   "skew": 0.326,
+   "kurt": 6.29,
+   "sr_per_period": -0.03336753559870028,
+   "n": 730,
+   "sharpe_raw": -0.638141385152269,
+   "max_dd_raw": 0.1276188500297084,
+   "ann_return_raw": -0.0375488880521444
+  },
+  "T4_blend": {
+   "start": "2022-01-01",
+   "end": "2023-12-31",
+   "days": 730,
+   "ann_return": 0.0095,
+   "ann_vol": 0.039,
+   "sharpe": 0.262,
+   "sortino": 0.323,
+   "max_dd": 0.0699,
+   "max_dd_days": 461,
+   "yearly": {
+    "2022": 0.056,
+    "2023": -0.035
+   },
+   "skew": -0.609,
+   "kurt": 11.01,
+   "sr_per_period": 0.013710791784799368,
+   "n": 730,
+   "sharpe_raw": 0.26221366079630476,
+   "max_dd_raw": 0.06992932036071231,
+   "ann_return_raw": 0.009520975813339216,
+   "class_pnl": {
+    "equity": -0.0106,
+    "bond": 0.0315,
+    "fx": 0.01,
+    "metal": -0.0073,
+    "energy": 0.0002,
+    "crypto": -0.0034
+   },
+   "top_class_share": 1.541,
+   "corr_long_only": -0.485,
+   "max_gross_held": 1.044,
+   "alt_financing": {
+    "ann_return": 0.0061,
+    "sharpe": 0.175
+   },
+   "cost_x2": {
+    "ann_return": 0.0061,
+    "sharpe": 0.176
+   },
+   "fragile": false,
+   "concentrated": true
+  }
+ },
+ "passed": true,
+ "dsr_trainval": {
+  "dsr": 0.1265,
+  "sr0_per_period": 0.04492,
+  "n_trials": 11,
+  "n_trials_preregistered": 12
+ },
+ "trainval_sharpe": {
+  "T1_L63": 0.15,
+  "T1_L126": 0.258,
+  "T1_L252": 0.202,
+  "T2_16_64": 0.584,
+  "T2_32_128": 0.443,
+  "T2_64_256": 0.119,
+  "T3_N50": 0.553,
+  "T3_N100": 0.362,
+  "T4_blend": 0.393,
+  "T5_L126": -0.464,
+  "T5_L252": -1.22
+ }
+}

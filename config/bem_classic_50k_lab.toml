@@ -1,0 +1,29 @@
+# BEM challenge rules checked 2026-11-17:
+# https://bemfunding.com/terms-of-use/bem-classic-normal
+# Instrument/costs below are MNQ RESEARCH ASSUMPTIONS, not BEM US100 specifications.
+[instrument]
+symbol = "MNQ"
+price_basis = "last"
+multiplier = 2.0
+tick_size = 0.25
+quantity_min = 1.0
+quantity_step = 1.0
+commission_per_side = 0.75
+slippage_points = 0.0
+source = "USER_SUPPLIED_REQUIRED"
+volume_kind = "trade_volume"
+
+[challenge]
+initial_balance = 50000.0
+phase_targets = [4500.0, 2250.0]
+daily_loss = 2250.0
+maximum_loss = 4500.0
+qualifying_day_profit = 250.0
+minimum_qualifying_days = 3
+reset_hour_utc = 22
+
+[execution]
+bar_minutes = 5
+position_scale = 1.0
+# Slippage is in PRICE POINTS, unlike Roboquant's percentage field.
+# Bid data requires a spread_price column; last-price futures data does not.

@@ -1,0 +1,21 @@
+# BekOS hesap risk profili (FundedNext kaldırıldı, kullanıcı kararı 2026-11-12).
+# Limitler kullanıcının 2026-11-12'de onayladığı tampon değerleridir; deterministik kodla uygulanır.
+
+[account]
+initial_balance = 10000.0
+currency = "USD"
+
+[limits]
+status = "approved"           # kullanıcı onayı 2026-11-12
+daily_stop_pct = 3.0          # gün içi kayıp (floating dahil) bu değere ulaşınca o gün yeni işlem yok
+max_loss_stop_pct = 6.0       # başlangıç bakiyesinden toplam kayıp; altına inilmez
+risk_per_trade_pct = 0.5
+max_open_risk_pct = 1.0
+
+[instrument]                  # XAUUSD
+contract_size = 100           # demo broker MT5 symbol_info (ölçüldü 2026-11-12)
+commission_rate_of_notional = 0.000016  # VARSAYIM: broker komisyonu bilinmiyor; önceki kötümser oran korundu
+leverage = 10                 # demo broker demo 1:10 (ölçüldü)
+volume_min = 0.05             # demo broker ölçümü; 0.01 duyarlılığı ayrıca raporlanır
+volume_step = 0.01
+daily_reset_tz = "UTC"

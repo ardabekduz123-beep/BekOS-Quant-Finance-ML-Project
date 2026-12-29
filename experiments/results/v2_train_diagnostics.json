@@ -1,0 +1,402 @@
+{
+ "T1_L63": {
+  "sharpe_gross": 0.929,
+  "ann_gross": 0.0416,
+  "sharpe_after_cost": 0.75,
+  "sharpe_net": 0.048,
+  "ann_cost": 0.008,
+  "ann_financing": 0.0314,
+  "by_class_ann": {
+   "equity": {
+    "gross": 0.002,
+    "cost": 0.0005,
+    "fin": 0.002
+   },
+   "bond": {
+    "gross": 0.0106,
+    "cost": 0.0046,
+    "fin": 0.0204
+   },
+   "fx": {
+    "gross": 0.0022,
+    "cost": 0.0008,
+    "fin": 0.0049
+   },
+   "metal": {
+    "gross": 0.0118,
+    "cost": 0.0008,
+    "fin": 0.0028
+   },
+   "energy": {
+    "gross": -0.0003,
+    "cost": 0.0007,
+    "fin": 0.001
+   },
+   "crypto": {
+    "gross": 0.0153,
+    "cost": 0.0005,
+    "fin": 0.0004
+   }
+  }
+ },
+ "T1_L126": {
+  "sharpe_gross": 0.993,
+  "ann_gross": 0.0435,
+  "sharpe_after_cost": 0.836,
+  "sharpe_net": 0.117,
+  "ann_cost": 0.0069,
+  "ann_financing": 0.0315,
+  "by_class_ann": {
+   "equity": {
+    "gross": 0.0025,
+    "cost": 0.0003,
+    "fin": 0.002
+   },
+   "bond": {
+    "gross": 0.0119,
+    "cost": 0.0047,
+    "fin": 0.0205
+   },
+   "fx": {
+    "gross": 0.0035,
+    "cost": 0.0005,
+    "fin": 0.0049
+   },
+   "metal": {
+    "gross": 0.0092,
+    "cost": 0.0008,
+    "fin": 0.0027
+   },
+   "energy": {
+    "gross": 0.0077,
+    "cost": 0.0004,
+    "fin": 0.001
+   },
+   "crypto": {
+    "gross": 0.0087,
+    "cost": 0.0003,
+    "fin": 0.0004
+   }
+  }
+ },
+ "T1_L252": {
+  "sharpe_gross": 0.501,
+  "ann_gross": 0.0226,
+  "sharpe_after_cost": 0.422,
+  "sharpe_net": -0.269,
+  "ann_cost": 0.0036,
+  "ann_financing": 0.0312,
+  "by_class_ann": {
+   "equity": {
+    "gross": 0.0071,
+    "cost": 0.0002,
+    "fin": 0.0019
+   },
+   "bond": {
+    "gross": 0.0064,
+    "cost": 0.0018,
+    "fin": 0.0203
+   },
+   "fx": {
+    "gross": -0.0031,
+    "cost": 0.0005,
+    "fin": 0.0049
+   },
+   "metal": {
+    "gross": 0.0009,
+    "cost": 0.0005,
+    "fin": 0.0027
+   },
+   "energy": {
+    "gross": 0.0032,
+    "cost": 0.0003,
+    "fin": 0.001
+   },
+   "crypto": {
+    "gross": 0.0081,
+    "cost": 0.0003,
+    "fin": 0.0003
+   }
+  }
+ },
+ "T2_16_64": {
+  "sharpe_gross": 1.031,
+  "ann_gross": 0.0414,
+  "sharpe_after_cost": 0.968,
+  "sharpe_net": 0.421,
+  "ann_cost": 0.0026,
+  "ann_financing": 0.022,
+  "by_class_ann": {
+   "equity": {
+    "gross": 0.0034,
+    "cost": 0.0002,
+    "fin": 0.0016
+   },
+   "bond": {
+    "gross": 0.0126,
+    "cost": 0.0013,
+    "fin": 0.0139
+   },
+   "fx": {
+    "gross": -0.0003,
+    "cost": 0.0002,
+    "fin": 0.0035
+   },
+   "metal": {
+    "gross": 0.0035,
+    "cost": 0.0004,
+    "fin": 0.0019
+   },
+   "energy": {
+    "gross": 0.0066,
+    "cost": 0.0002,
+    "fin": 0.0008
+   },
+   "crypto": {
+    "gross": 0.0156,
+    "cost": 0.0002,
+    "fin": 0.0003
+   }
+  }
+ },
+ "T2_32_128": {
+  "sharpe_gross": 0.855,
+  "ann_gross": 0.0349,
+  "sharpe_after_cost": 0.819,
+  "sharpe_net": 0.181,
+  "ann_cost": 0.0015,
+  "ann_financing": 0.026,
+  "by_class_ann": {
+   "equity": {
+    "gross": 0.0055,
+    "cost": 0.0001,
+    "fin": 0.0017
+   },
+   "bond": {
+    "gross": 0.0113,
+    "cost": 0.0008,
+    "fin": 0.017
+   },
+   "fx": {
+    "gross": 0.0003,
+    "cost": 0.0001,
+    "fin": 0.004
+   },
+   "metal": {
+    "gross": 0.006,
+    "cost": 0.0002,
+    "fin": 0.0022
+   },
+   "energy": {
+    "gross": 0.0049,
+    "cost": 0.0002,
+    "fin": 0.0009
+   },
+   "crypto": {
+    "gross": 0.0068,
+    "cost": 0.0001,
+    "fin": 0.0003
+   }
+  }
+ },
+ "T2_64_256": {
+  "sharpe_gross": 0.529,
+  "ann_gross": 0.0216,
+  "sharpe_after_cost": 0.502,
+  "sharpe_net": -0.184,
+  "ann_cost": 0.0011,
+  "ann_financing": 0.0281,
+  "by_class_ann": {
+   "equity": {
+    "gross": 0.0043,
+    "cost": 0.0001,
+    "fin": 0.0016
+   },
+   "bond": {
+    "gross": 0.0048,
+    "cost": 0.0006,
+    "fin": 0.0189
+   },
+   "fx": {
+    "gross": -0.0016,
+    "cost": 0.0001,
+    "fin": 0.004
+   },
+   "metal": {
+    "gross": 0.0048,
+    "cost": 0.0002,
+    "fin": 0.0023
+   },
+   "energy": {
+    "gross": 0.0013,
+    "cost": 0.0001,
+    "fin": 0.0009
+   },
+   "crypto": {
+    "gross": 0.0081,
+    "cost": 0.0001,
+    "fin": 0.0003
+   }
+  }
+ },
+ "T3_N50": {
+  "sharpe_gross": 1.094,
+  "ann_gross": 0.0461,
+  "sharpe_after_cost": 1.027,
+  "sharpe_net": 0.467,
+  "ann_cost": 0.0028,
+  "ann_financing": 0.0236,
+  "by_class_ann": {
+   "equity": {
+    "gross": 0.0034,
+    "cost": 0.0002,
+    "fin": 0.0015
+   },
+   "bond": {
+    "gross": 0.0124,
+    "cost": 0.0016,
+    "fin": 0.0156
+   },
+   "fx": {
+    "gross": 0.0001,
+    "cost": 0.0002,
+    "fin": 0.0034
+   },
+   "metal": {
+    "gross": 0.0057,
+    "cost": 0.0004,
+    "fin": 0.0021
+   },
+   "energy": {
+    "gross": 0.0074,
+    "cost": 0.0002,
+    "fin": 0.0007
+   },
+   "crypto": {
+    "gross": 0.0171,
+    "cost": 0.0002,
+    "fin": 0.0003
+   }
+  }
+ },
+ "T3_N100": {
+  "sharpe_gross": 0.684,
+  "ann_gross": 0.0283,
+  "sharpe_after_cost": 0.643,
+  "sharpe_net": 0.077,
+  "ann_cost": 0.0017,
+  "ann_financing": 0.0234,
+  "by_class_ann": {
+   "equity": {
+    "gross": 0.0044,
+    "cost": 0.0001,
+    "fin": 0.0016
+   },
+   "bond": {
+    "gross": 0.0107,
+    "cost": 0.0009,
+    "fin": 0.0152
+   },
+   "fx": {
+    "gross": -0.0003,
+    "cost": 0.0001,
+    "fin": 0.0036
+   },
+   "metal": {
+    "gross": 0.0023,
+    "cost": 0.0003,
+    "fin": 0.0019
+   },
+   "energy": {
+    "gross": 0.0039,
+    "cost": 0.0002,
+    "fin": 0.0008
+   },
+   "crypto": {
+    "gross": 0.0072,
+    "cost": 0.0001,
+    "fin": 0.0003
+   }
+  }
+ },
+ "T4_blend": {
+  "sharpe_gross": 0.883,
+  "ann_gross": 0.0331,
+  "sharpe_after_cost": 0.789,
+  "sharpe_net": 0.221,
+  "ann_cost": 0.0035,
+  "ann_financing": 0.0213,
+  "by_class_ann": {
+   "equity": {
+    "gross": 0.004,
+    "cost": 0.0002,
+    "fin": 0.0015
+   },
+   "bond": {
+    "gross": 0.0096,
+    "cost": 0.0021,
+    "fin": 0.0137
+   },
+   "fx": {
+    "gross": 0.0004,
+    "cost": 0.0003,
+    "fin": 0.0034
+   },
+   "metal": {
+    "gross": 0.0062,
+    "cost": 0.0004,
+    "fin": 0.0017
+   },
+   "energy": {
+    "gross": 0.0035,
+    "cost": 0.0003,
+    "fin": 0.0007
+   },
+   "crypto": {
+    "gross": 0.0095,
+    "cost": 0.0002,
+    "fin": 0.0002
+   }
+  }
+ },
+ "T5_L126": {
+  "sharpe_gross": 0.059,
+  "ann_gross": 0.001,
+  "sharpe_after_cost": -0.079,
+  "sharpe_net": -2.493,
+  "ann_cost": 0.0023,
+  "ann_financing": 0.0404,
+  "by_class_ann": {
+   "bond": {
+    "gross": 0.0035,
+    "cost": 0.0019,
+    "fin": 0.0347
+   },
+   "fx": {
+    "gross": -0.0025,
+    "cost": 0.0003,
+    "fin": 0.0057
+   }
+  }
+ },
+ "T5_L252": {
+  "sharpe_gross": -0.627,
+  "ann_gross": -0.0104,
+  "sharpe_after_cost": -0.728,
+  "sharpe_net": -3.363,
+  "ann_cost": 0.0017,
+  "ann_financing": 0.0448,
+  "by_class_ann": {
+   "bond": {
+    "gross": -0.0094,
+    "cost": 0.0015,
+    "fin": 0.0393
+   },
+   "fx": {
+    "gross": -0.001,
+    "cost": 0.0002,
+    "fin": 0.0055
+   }
+  }
+ }
+}

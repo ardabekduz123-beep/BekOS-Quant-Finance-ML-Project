@@ -1,0 +1,202 @@
+{
+ "fixed_2": {
+  "full": {
+   "label": "fixed_2",
+   "starts": 1077,
+   "passed": 949,
+   "breached": 128,
+   "pass_rate": 0.881,
+   "breach_reasons": {
+    "maximum_loss": 128
+   },
+   "days_p25_50_75": [
+    218,
+    331,
+    466
+   ]
+  },
+  "recent": {
+   "label": "fixed_2 2025+",
+   "starts": 238,
+   "passed": 128,
+   "breached": 110,
+   "pass_rate": 0.538,
+   "breach_reasons": {
+    "maximum_loss": 110
+   },
+   "days_p25_50_75": [
+    148,
+    190,
+    239
+   ]
+  }
+ },
+ "cushion_2": {
+  "full": {
+   "label": "cushion_2",
+   "starts": 861,
+   "passed": 860,
+   "breached": 1,
+   "pass_rate": 0.999,
+   "breach_reasons": {
+    "maximum_loss": 1
+   },
+   "days_p25_50_75": [
+    310,
+    463,
+    641
+   ]
+  },
+  "recent": {
+   "label": "cushion_2 2025+",
+   "starts": 43,
+   "passed": 42,
+   "breached": 1,
+   "pass_rate": 0.977,
+   "breach_reasons": {
+    "maximum_loss": 1
+   },
+   "days_p25_50_75": [
+    227,
+    255,
+    580
+   ]
+  }
+ },
+ "fixed_3": {
+  "full": {
+   "label": "fixed_3",
+   "starts": 1084,
+   "passed": 931,
+   "breached": 153,
+   "pass_rate": 0.859,
+   "breach_reasons": {
+    "maximum_loss": 110,
+    "daily_loss": 43
+   },
+   "days_p25_50_75": [
+    127,
+    246,
+    364
+   ]
+  },
+  "recent": {
+   "label": "fixed_3 2025+",
+   "starts": 245,
+   "passed": 113,
+   "breached": 132,
+   "pass_rate": 0.461,
+   "breach_reasons": {
+    "maximum_loss": 89,
+    "daily_loss": 43
+   },
+   "days_p25_50_75": [
+    57,
+    85,
+    121
+   ]
+  }
+ },
+ "cushion_3": {
+  "full": {
+   "label": "cushion_3",
+   "starts": 972,
+   "passed": 916,
+   "breached": 56,
+   "pass_rate": 0.942,
+   "breach_reasons": {
+    "maximum_loss": 44,
+    "daily_loss": 12
+   },
+   "days_p25_50_75": [
+    192,
+    360,
+    590
+   ]
+  },
+  "recent": {
+   "label": "cushion_3 2025+",
+   "starts": 133,
+   "passed": 80,
+   "breached": 53,
+   "pass_rate": 0.602,
+   "breach_reasons": {
+    "maximum_loss": 41,
+    "daily_loss": 12
+   },
+   "days_p25_50_75": [
+    57,
+    101,
+    162
+   ]
+  }
+ },
+ "fixed_4": {
+  "full": {
+   "label": "fixed_4",
+   "starts": 1102,
+   "passed": 411,
+   "breached": 691,
+   "pass_rate": 0.373,
+   "breach_reasons": {
+    "daily_loss": 518,
+    "maximum_loss": 173
+   },
+   "days_p25_50_75": [
+    92,
+    169,
+    244
+   ]
+  },
+  "recent": {
+   "label": "fixed_4 2025+",
+   "starts": 263,
+   "passed": 23,
+   "breached": 240,
+   "pass_rate": 0.087,
+   "breach_reasons": {
+    "daily_loss": 167,
+    "maximum_loss": 73
+   },
+   "days_p25_50_75": [
+    53,
+    72,
+    77
+   ]
+  }
+ },
+ "cushion_4": {
+  "full": {
+   "label": "cushion_4",
+   "starts": 1059,
+   "passed": 420,
+   "breached": 639,
+   "pass_rate": 0.397,
+   "breach_reasons": {
+    "daily_loss": 559,
+    "maximum_loss": 80
+   },
+   "days_p25_50_75": [
+    113,
+    216,
+    339
+   ]
+  },
+  "recent": {
+   "label": "cushion_4 2025+",
+   "starts": 220,
+   "passed": 31,
+   "breached": 189,
+   "pass_rate": 0.141,
+   "breach_reasons": {
+    "daily_loss": 111,
+    "maximum_loss": 78
+   },
+   "days_p25_50_75": [
+    56,
+    81,
+    100
+   ]
+  }
+ }
+}

@@ -1,0 +1,17 @@
+# BekOS pinned environment - Python 3.13.3 (Windows x64). Generated 2026-11-12 via pip freeze.
+# pandas<3 required: NautilusTrader 1.231.0 BarDataWrangler fails on pandas 3 (read-only buffer).
+click==8.5.1
+colorama==0.4.6
+fsspec==2026.2.0
+msgspec==0.22.0
+MetaTrader5==5.0.6231
+nautilus_trader==1.231.0
+numpy==2.5.4
+pandas==2.3.3
+portion==2.6.3
+pyarrow==26.0.1
+python-dateutil==4.0.0
+pytz==2026.6
+sortedcontainers==2.4.0
+tqdm==4.70.1
+tzdata==2026.6

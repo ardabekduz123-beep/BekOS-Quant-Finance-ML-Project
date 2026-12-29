@@ -1,0 +1,29 @@
+{
+ "N1": {
+  "engine_days": 898,
+  "independent_days": 898,
+  "common": 898,
+  "max_abs_diff": 6.938893903907228e-18,
+  "days_diff_gt_1e9": 0,
+  "engine_sum": 0.468091366431783,
+  "independent_sum": 0.468091366431783
+ },
+ "N2": {
+  "engine_days": 898,
+  "independent_days": 898,
+  "common": 898,
+  "max_abs_diff": 1.734723475976807e-18,
+  "days_diff_gt_1e9": 0,
+  "engine_sum": 0.2748585046637971,
+  "independent_sum": 0.27485850466379713
+ },
+ "N3": {
+  "engine_days": 897,
+  "independent_days": 898,
+  "common": 897,
+  "max_abs_diff": 3.469446951953614e-18,
+  "days_diff_gt_1e9": 0,
+  "engine_sum": 0.3612876326783025,
+  "independent_sum": 0.36128763267830244
+ }
+}

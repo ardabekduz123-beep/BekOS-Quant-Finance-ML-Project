@@ -1,0 +1,112 @@
+{
+  "preregistration": "docs/N2_OOS_2011_2016.md",
+  "period": [
+    "2011-01-01",
+    "2016-11-28"
+  ],
+  "code_sha256": {
+    "bekos/intramom.py": "9380d3f62b89511321693b01ffe1237308506a10b904fedf4fc8dc8c02c39627",
+    "experiments/n2_oos_2011_2016.py": "57c4f744a38465dc557e81aeb39be77069f910b321a6716fd7786055df5bba63",
+    "tools/oos_2010_2016_prepare.py": "c3629dec6c6c13dc78e1db1c26a97d78d0b14689b15607d50611da4e14277891"
+  },
+  "inputs": {
+    "B_github_nq": {
+      "path": "data\\derived\\n2_github_nq_m5v_2010-2016.csv",
+      "sha256": "42231d29ba91200455511ee85cf98f43c1bf2c897025c6955e6a71d906af1d4e"
+    },
+    "A_histdata_nsxusd": {
+      "path": "data\\derived\\n2_histdata_nsxusd_m5v_2010-2016.csv",
+      "sha256": "c753ba975d9799b13fa28546cbdfa005e967544e624b9e55744ade98452eb9f4"
+    }
+  },
+  "results": {
+    "B_github_nq": {
+      "cost_x1": {
+        "start": "2011-01-03",
+        "end": "2016-11-28",
+        "days": 1466,
+        "ann_return": -0.0522,
+        "ann_vol": 0.067,
+        "sharpe": -0.767,
+        "max_dd": 0.2914,
+        "max_dd_days": 1431,
+        "yearly": {
+          "2011": -0.077,
+          "2012": -0.0262,
+          "2013": -0.0825,
+          "2014": -0.0157,
+          "2015": -0.0133,
+          "2016": -0.0899
+        },
+        "active_days": 897,
+        "total_return": -0.2711
+      },
+      "cost_x2": {
+        "start": "2011-01-03",
+        "end": "2016-11-28",
+        "days": 1466,
+        "ann_return": -0.1606,
+        "ann_vol": 0.0693,
+        "sharpe": -2.492,
+        "max_dd": 0.6476,
+        "max_dd_days": 1447,
+        "yearly": {
+          "2011": -0.2312,
+          "2012": -0.1594,
+          "2013": -0.1884,
+          "2014": -0.11,
+          "2015": -0.0954,
+          "2016": -0.1576
+        },
+        "active_days": 897,
+        "total_return": -0.6443
+      },
+      "full_days_in_period": 1466,
+      "rolls_detected_in_period": []
+    },
+    "A_histdata_nsxusd": {
+      "cost_x1": {
+        "start": "2011-01-03",
+        "end": "2016-11-28",
+        "days": 1450,
+        "ann_return": -0.0716,
+        "ann_vol": 0.0668,
+        "sharpe": -1.079,
+        "max_dd": 0.3734,
+        "max_dd_days": 1432,
+        "yearly": {
+          "2011": -0.1064,
+          "2012": -0.0224,
+          "2013": -0.1061,
+          "2014": -0.0324,
+          "2015": -0.0704,
+          "2016": -0.0816
+        },
+        "active_days": 883,
+        "total_return": -0.3549
+      },
+      "cost_x2": {
+        "start": "2011-01-03",
+        "end": "2016-11-28",
+        "days": 1450,
+        "ann_return": -0.1822,
+        "ann_vol": 0.0693,
+        "sharpe": -2.866,
+        "max_dd": 0.6994,
+        "max_dd_days": 1432,
+        "yearly": {
+          "2011": -0.2586,
+          "2012": -0.1605,
+          "2013": -0.216,
+          "2014": -0.1316,
+          "2015": -0.1499,
+          "2016": -0.1533
+        },
+        "active_days": 883,
+        "total_return": -0.695
+      },
+      "full_days_in_period": 1450,
+      "rolls_detected_in_period": []
+    }
+  }
+}

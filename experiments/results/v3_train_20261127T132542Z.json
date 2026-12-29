@@ -1,0 +1,1134 @@
+{
+ "period": "train",
+ "utc": "20261127T132542Z",
+ "data": {
+  "SPX": {
+   "sha256": "9e4e46a53bd6b1e09db633655e02f74c82901b7f851b16c16f4756a3196543d2",
+   "rows": 2511,
+   "name": "US 500",
+   "first": "2016-11-29",
+   "last": "2026-11-25"
+  },
+  "NDX": {
+   "sha256": "663b340ae3760e15e9a3c831ebb596fbede3d02c11d479dfce70680de985ac61",
+   "rows": 2512,
+   "name": "US Tech 100",
+   "first": "2016-11-29",
+   "last": "2026-11-25"
+  },
+  "RUT": {
+   "sha256": "a190e3d6fd27eb64df7cfd2449ef0239cdbdd64940c4258521bab6aab9a3f4a2",
+   "rows": 2360,
+   "name": "US 2000",
+   "first": "2017-07-10",
+   "last": "2026-11-25"
+  },
+  "BUK100P": {
+   "sha256": "beab89210556a4823084de26ea3c204b1baafd1c4cfeb6898a9a9bd24e80c62a",
+   "rows": 640,
+   "name": "UK 100",
+   "first": "2024-04-09",
+   "last": "2026-11-26"
+  },
+  "BDE40P": {
+   "sha256": "b37d4affd8e49fede698fa14e16653190a3c4cb25fc678a794fbcf443d00c24e",
+   "rows": 642,
+   "name": "Germany 40",
+   "first": "2024-04-09",
+   "last": "2026-11-26"
+  },
+  "BEZ50P": {
+   "sha256": "58c7c122263f56de5a57c140abbf145fdaa3cfba202339246cb198426152b30f",
+   "rows": 646,
+   "name": "Eurozone 50",
+   "first": "2024-04-09",
+   "last": "2026-11-26"
+  },
+  "US2Y": {
+   "sha256": "2437982e2855f152260f421bf238bd06999040afd93832bcae9baa8d0ed660e9",
+   "rows": 2516,
+   "name": "2-Year Treasury Futures",
+   "first": "2016-11-29",
+   "last": "2026-11-24"
+  },
+  "US5Y": {
+   "sha256": "d5e4424e538fdf72a300d32ef44d0c9d96fecc89611b4ee4fda503641e1e7179",
+   "rows": 2516,
+   "name": "5-Year Treasury Futures",
+   "first": "2016-11-29",
+   "last": "2026-11-24"
+  },
+  "US10Y": {
+   "sha256": "874f58e2f4e67766a2d5f56a791f29aabedf1b5441769a742309bb38c77c27ae",
+   "rows": 2516,
+   "name": "10-Year Treasury Futures",
+   "first": "2016-11-29",
+   "last": "2026-11-24"
+  },
+  "US30Y": {
+   "sha256": "251799b9dd94b413a4600b6a3e0a13a2a075afb9e2f69947a788624b82464f0d",
+   "rows": 2516,
+   "name": "30-Year Treasury Futures",
+   "first": "2016-11-29",
+   "last": "2026-11-24"
+  },
+  "EUR_USD": {
+   "sha256": "c441e789108ecbf133e6e6ba1c3fb436d599a264b9a54a426bcbc434acd2e92b",
+   "rows": 2595,
+   "name": "EUR/USD",
+   "first": "2016-11-29",
+   "last": "2026-11-27"
+  },
+  "GBP_USD": {
+   "sha256": "c75f4c34f6b8fb1aa0d6fef72e3d0eef31838ffddbd6cd096d7fe4b4ce00e869",
+   "rows": 2595,
+   "name": "GBP/USD",
+   "first": "2016-11-29",
+   "last": "2026-11-27"
+  },
+  "XAU/USD": {
+   "sha256": "cb1933cc4b0b4c53ec6c619e11a3e3ed80e7ae9f453723068a284e85af2d8286",
+   "rows": 2569,
+   "name": "Gold",
+   "first": "2016-11-29",
+   "last": "2026-11-24"
+  },
+  "XAG/USD": {
+   "sha256": "f7882e8df9d901401de85c917173c0454c0ac6111f4cf8be79240e009f60c2db",
+   "rows": 2458,
+   "name": "Silver",
+   "first": "2016-12-05",
+   "last": "2026-11-24"
+  },
+  "XCU/USD": {
+   "sha256": "084c8c034e128026d53421832f0ad50c2b96b1589d739e195c2c9fc1ccb63c54",
+   "rows": 2361,
+   "name": "Copper",
+   "first": "2016-11-29",
+   "last": "2026-11-24"
+  },
+  "XPT/USD": {
+   "sha256": "4cdd46732be38a146480168b1992548e9f1de3d3f8bdcc2773011d298b60106f",
+   "rows": 1309,
+   "name": "Platinum",
+   "first": "2021-11-01",
+   "last": "2026-11-24"
+  },
+  "BCO/USD": {
+   "sha256": "e18a3bfff108d126c03bb83668e2a9dfc598988065930847d7800daeb5844f5e",
+   "rows": 2473,
+   "name": "Brent Crude Oil",
+   "first": "2016-11-29",
+   "last": "2026-11-24"
+  },
+  "WTICO/USD": {
+   "sha256": "a1ac741cdafe5e09f1c864ebb881f33d07f7ea305cd33d5882c76894f3d6b92a",
+   "rows": 2535,
+   "name": "WTI Crude Oil",
+   "first": "2016-11-29",
+   "last": "2026-11-24"
+  },
+  "NATGAS/USD": {
+   "sha256": "173b2ea28c6c97951eb43eeef65501a931272dd2e94f7613399d0d0ad1f297eb",
+   "rows": 2192,
+   "name": "Natural Gas",
+   "first": "2016-11-29",
+   "last": "2026-11-24"
+  },
+  "CORN/USD": {
+   "sha256": "732b19ea7ecaa770d6d563da8f9eb3b0ff0e0ab81717a49fa061efd8a1274ffe",
+   "rows": 34,
+   "name": "Corn",
+   "first": "2026-10-08",
+   "last": "2026-11-24"
+  },
+  "WHEAT/USD": {
+   "sha256": "7f52ec94181c498ea94cedcc86efb235768f695a6601cd4560fbe1a61a6a60d7",
+   "rows": 34,
+   "name": "Wheat",
+   "first": "2026-10-08",
+   "last": "2026-11-24"
+  },
+  "SOYBN/USD": {
+   "sha256": "724f9add71582830a924fd1fd663e4f8a3c6ba5bcafa107fe69c7ae39698386f",
+   "rows": 2176,
+   "name": "Soybeans",
+   "first": "2017-12-01",
+   "last": "2026-11-24"
+  },
+  "SUGAR/USD": {
+   "sha256": "6667ba79146eec142a37c133c7bb61240db0ce8aac2952a866d0e85eb5af9086",
+   "rows": 8,
+   "name": "Raw Sugar",
+   "first": "2026-10-07",
+   "last": "2026-10-16"
+  },
+  "BTCUSDT": {
+   "sha256": "3b1511b159bee3d338984dcf834047989908289be6e72a42a9ed912487d6cc77",
+   "rows": 3389,
+   "name": "Bitcoin",
+   "first": "2017-08-17",
+   "last": "2026-11-26"
+  },
+  "ETHUSDT": {
+   "sha256": "3797d5561b169c4f44ef60f42120d3bcd56888ce032e713e123deb41720284b9",
+   "rows": 3389,
+   "name": "Ethereum",
+   "first": "2017-08-17",
+   "last": "2026-11-26"
+  },
+  "USD_JPY": {
+   "sha256": "7308a9eec0081d4cc9612f75c35132043e6466ced8c8166a6bbf0565149b4841",
+   "rows": 2592,
+   "name": "USDJPY (MT5 demo D1)",
+   "first": "2016-11-29",
+   "last": "2026-11-27"
+  },
+  "AUD_USD": {
+   "sha256": "f13090cc42202fa8f0c0484f8fd77a9c1d18331574cb8fa833f75a6849cc3256",
+   "rows": 2592,
+   "name": "AUDUSD (MT5 demo D1)",
+   "first": "2016-11-29",
+   "last": "2026-11-27"
+  },
+  "USD_CAD": {
+   "sha256": "2eafe1c4c5f58312fdbcc335eae241b0a766d08bf3affb536dfcf3f4e12dce2d",
+   "rows": 2592,
+   "name": "USDCAD (MT5 demo D1)",
+   "first": "2016-11-29",
+   "last": "2026-11-27"
+  }
+ },
+ "code": {
+  "bekos/macro/data.py": "8281816df8761ff5",
+  "bekos/macro/signals.py": "1980d8336dc6f1df",
+  "bekos/macro/portfolio.py": "88c95df56c077a80",
+  "bekos/macro/report.py": "df2041eb7c34c1d5",
+  "tools/run_v2.py": "af025dd372339714",
+  "bekos/macro/financing.py": "7bb4313b885b54e0",
+  "tools/run_v3.py": "b537db1ad6818224"
+ },
+ "candidate": "T4_blend",
+ "note": "information only; train data were seen in v2",
+ "gates": {
+  "series": {
+   "SPX": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 2.137,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [
+     [
+      "2020-03-04",
+      0.0414
+     ],
+     [
+      "2020-03-10",
+      0.0517
+     ],
+     [
+      "2020-03-12",
+      -0.1037
+     ],
+     [
+      "2020-03-13",
+      0.0908
+     ],
+     [
+      "2020-03-17",
+      0.0641
+     ]
+    ],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "NDX": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 2.137,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [
+     [
+      "2020-03-12",
+      -0.0983
+     ],
+     [
+      "2020-03-13",
+      0.0911
+     ]
+    ],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "RUT": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 2.08,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [
+     [
+      "2020-03-13",
+      0.0754
+     ],
+     [
+      "2020-03-17",
+      0.0867
+     ]
+    ],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "US2Y": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 2.061,
+    "alive_at_horizon": true,
+    "roll_days": [
+     "2017-03-01",
+     "2017-05-31",
+     "2017-08-31",
+     "2017-12-01",
+     "2018-02-28",
+     "2018-05-31",
+     "2018-08-30",
+     "2018-12-03",
+     "2019-02-28",
+     "2019-05-31",
+     "2019-08-30",
+     "2019-11-29",
+     "2020-02-28",
+     "2020-05-29",
+     "2020-08-31",
+     "2021-02-26",
+     "2021-05-28",
+     "2021-08-31",
+     "2021-11-29"
+    ],
+    "bad_prints": [
+     [
+      "2020-03-09",
+      0.0033
+     ],
+     [
+      "2021-02-25",
+      -0.0008
+     ]
+    ],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "US5Y": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 2.061,
+    "alive_at_horizon": true,
+    "roll_days": [
+     "2017-03-01",
+     "2017-06-01",
+     "2017-08-29",
+     "2017-11-30",
+     "2018-02-28",
+     "2018-05-29",
+     "2018-08-31",
+     "2018-12-03",
+     "2019-02-28",
+     "2019-05-31",
+     "2019-08-29",
+     "2019-11-29",
+     "2020-02-28",
+     "2020-05-29",
+     "2020-08-31",
+     "2020-11-30",
+     "2021-02-26",
+     "2021-05-28",
+     "2021-08-31",
+     "2021-11-29"
+    ],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "US10Y": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 2.061,
+    "alive_at_horizon": true,
+    "roll_days": [
+     "2017-03-01",
+     "2017-06-01",
+     "2017-08-31",
+     "2017-12-01",
+     "2018-03-01",
+     "2018-05-29",
+     "2018-09-04",
+     "2018-12-03",
+     "2019-02-28",
+     "2019-05-31",
+     "2019-08-29",
+     "2019-11-29",
+     "2020-02-28",
+     "2020-05-29",
+     "2020-08-31",
+     "2020-11-30",
+     "2021-02-26",
+     "2021-05-28",
+     "2021-08-31",
+     "2021-11-29"
+    ],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "US30Y": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 2.061,
+    "alive_at_horizon": true,
+    "roll_days": [
+     "2017-03-01",
+     "2017-06-01",
+     "2017-08-29",
+     "2017-11-30",
+     "2018-03-01",
+     "2018-05-29",
+     "2018-09-04",
+     "2018-12-03",
+     "2019-02-28",
+     "2019-05-31",
+     "2019-08-30",
+     "2019-12-02",
+     "2020-02-28",
+     "2020-05-29",
+     "2020-08-31",
+     "2020-11-30",
+     "2021-02-26",
+     "2021-05-28",
+     "2021-08-31",
+     "2021-11-29"
+    ],
+    "bad_prints": [
+     [
+      "2020-03-09",
+      0.0356
+     ]
+    ],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "EUR_USD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 0.0,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "GBP_USD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 0.0,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "XAU/USD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 0.0,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "XAG/USD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 8.27,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [
+     [
+      "2021-02-01",
+      0.0768
+     ]
+    ],
+    "ohlc_bad_pct": 0.0,
+    "kept": false,
+    "reasons": [
+     "coverage: 8.27% days missing"
+    ]
+   },
+   "XCU/USD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 8.702,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": false,
+    "reasons": [
+     "coverage: 8.702% days missing"
+    ]
+   },
+   "XPT/USD": {
+    "starts_before_2017_12_01": false,
+    "missing_pct": 0.0,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": false,
+    "reasons": [
+     "coverage: starts on/after 2017-12-01"
+    ]
+   },
+   "BCO/USD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 2.748,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "WTICO/USD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 0.076,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "NATGAS/USD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 9.244,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": false,
+    "reasons": [
+     "coverage: 9.244% days missing"
+    ]
+   },
+   "SOYBN/USD": {
+    "starts_before_2017_12_01": false,
+    "missing_pct": 4.0,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": false,
+    "reasons": [
+     "coverage: starts on/after 2017-12-01",
+     "coverage: 4.0% days missing"
+    ]
+   },
+   "BTCUSDT": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 0.0,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "ETHUSDT": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 0.0,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "USD_JPY": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 0.0,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [
+     [
+      "2020-03-09",
+      0.0285
+     ],
+     [
+      "2020-03-16",
+      0.0198
+     ]
+    ],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "AUD_USD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 0.0,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   },
+   "USD_CAD": {
+    "starts_before_2017_12_01": true,
+    "missing_pct": 0.0,
+    "alive_at_horizon": true,
+    "roll_days": [],
+    "bad_prints": [],
+    "ohlc_bad_pct": 0.0,
+    "kept": true,
+    "reasons": []
+   }
+  },
+  "summary": {
+   "n_kept": 17,
+   "n_classes": 6,
+   "by_class": {
+    "equity": [
+     "SPX",
+     "NDX",
+     "RUT"
+    ],
+    "bond": [
+     "US2Y",
+     "US5Y",
+     "US10Y",
+     "US30Y"
+    ],
+    "fx": [
+     "EUR_USD",
+     "GBP_USD",
+     "USD_JPY",
+     "AUD_USD",
+     "USD_CAD"
+    ],
+    "metal": [
+     "XAU/USD"
+    ],
+    "energy": [
+     "BCO/USD",
+     "WTICO/USD"
+    ],
+    "crypto": [
+     "BTCUSDT",
+     "ETHUSDT"
+    ]
+   },
+   "passes": true
+  }
+ },
+ "universe": [
+  "AUD_USD",
+  "BCO/USD",
+  "BTCUSDT",
+  "ETHUSDT",
+  "EUR_USD",
+  "GBP_USD",
+  "NDX",
+  "RUT",
+  "SPX",
+  "US10Y",
+  "US2Y",
+  "US30Y",
+  "US5Y",
+  "USD_CAD",
+  "USD_JPY",
+  "WTICO/USD",
+  "XAU/USD"
+ ],
+ "results": {
+  "long_only": {
+   "start": "2017-12-01",
+   "end": "2021-12-31",
+   "days": 1492,
+   "ann_return": 0.0229,
+   "ann_vol": 0.0484,
+   "sharpe": 0.491,
+   "sortino": 0.58,
+   "max_dd": 0.1166,
+   "max_dd_days": 918,
+   "yearly": {
+    "2017": 0.0174,
+    "2018": -0.0801,
+    "2019": 0.08,
+    "2020": 0.0733,
+    "2021": 0.011
+   },
+   "skew": -0.908,
+   "kurt": 8.419,
+   "sr_per_period": 0.02569513576270494,
+   "n": 1492,
+   "sharpe_raw": 0.4912376202556793,
+   "max_dd_raw": 0.11659587239343794,
+   "ann_return_raw": 0.022858200451827404
+  },
+  "T1_L63": {
+   "start": "2017-12-01",
+   "end": "2021-12-31",
+   "days": 1492,
+   "ann_return": 0.0136,
+   "ann_vol": 0.0449,
+   "sharpe": 0.324,
+   "sortino": 0.416,
+   "max_dd": 0.0503,
+   "max_dd_days": 511,
+   "yearly": {
+    "2017": 0.01,
+    "2018": 0.0314,
+    "2019": 0.0062,
+    "2020": 0.0212,
+    "2021": -0.0127
+   },
+   "skew": 0.124,
+   "kurt": 15.095,
+   "sr_per_period": 0.01693137727820817,
+   "n": 1492,
+   "sharpe_raw": 0.3236927626539418,
+   "max_dd_raw": 0.050322002788378284,
+   "ann_return_raw": 0.013616043236711839,
+   "class_pnl": {
+    "equity": -0.011,
+    "bond": -0.0047,
+    "fx": -0.0017,
+    "metal": 0.0373,
+    "energy": -0.0124,
+    "crypto": 0.0518
+   },
+   "top_class_share": 0.874,
+   "corr_long_only": 0.234,
+   "max_gross_held": 2.879,
+   "cost_x2": {
+    "ann_return": -0.0016,
+    "sharpe": -0.012
+   },
+   "fragile": true,
+   "concentrated": true
+  },
+  "T1_L126": {
+   "start": "2017-12-01",
+   "end": "2021-12-31",
+   "days": 1492,
+   "ann_return": 0.0165,
+   "ann_vol": 0.0439,
+   "sharpe": 0.394,
+   "sortino": 0.487,
+   "max_dd": 0.0664,
+   "max_dd_days": 725,
+   "yearly": {
+    "2017": 0.0163,
+    "2018": 0.0454,
+    "2019": -0.0526,
+    "2020": 0.0668,
+    "2021": -0.0044
+   },
+   "skew": -0.165,
+   "kurt": 12.673,
+   "sr_per_period": 0.02059238912024562,
+   "n": 1492,
+   "sharpe_raw": 0.39368370419318266,
+   "max_dd_raw": 0.06640052058154522,
+   "ann_return_raw": 0.016468010588201798,
+   "class_pnl": {
+    "equity": -0.0082,
+    "bond": 0.0006,
+    "fx": 0.0047,
+    "metal": 0.0255,
+    "energy": 0.0217,
+    "crypto": 0.0263
+   },
+   "top_class_share": 0.373,
+   "corr_long_only": 0.276,
+   "max_gross_held": 2.95,
+   "cost_x2": {
+    "ann_return": 0.0024,
+    "sharpe": 0.075
+   },
+   "fragile": false,
+   "concentrated": false
+  },
+  "T1_L252": {
+   "start": "2017-12-01",
+   "end": "2021-12-31",
+   "days": 1492,
+   "ann_return": 0.0025,
+   "ann_vol": 0.0452,
+   "sharpe": 0.079,
+   "sortino": 0.094,
+   "max_dd": 0.1178,
+   "max_dd_days": 1361,
+   "yearly": {
+    "2017": 0.0085,
+    "2018": -0.0414,
+    "2019": -0.0195,
+    "2020": 0.0794,
+    "2021": -0.0125
+   },
+   "skew": -0.378,
+   "kurt": 11.521,
+   "sr_per_period": 0.004107173857592618,
+   "n": 1492,
+   "sharpe_raw": 0.07852063248128728,
+   "max_dd_raw": 0.11779791180789789,
+   "ann_return_raw": 0.0025306023917379683,
+   "class_pnl": {
+    "equity": 0.0116,
+    "bond": 0.001,
+    "fx": -0.0224,
+    "metal": -0.0044,
+    "energy": 0.0043,
+    "crypto": 0.0244
+   },
+   "top_class_share": 1.683,
+   "corr_long_only": 0.35,
+   "max_gross_held": 2.967,
+   "cost_x2": {
+    "ann_return": -0.0053,
+    "sharpe": -0.094
+   },
+   "fragile": true,
+   "concentrated": true
+  },
+  "T2_16_64": {
+   "start": "2017-12-01",
+   "end": "2021-12-31",
+   "days": 1492,
+   "ann_return": 0.0261,
+   "ann_vol": 0.0402,
+   "sharpe": 0.661,
+   "sortino": 0.839,
+   "max_dd": 0.0473,
+   "max_dd_days": 329,
+   "yearly": {
+    "2017": 0.0055,
+    "2018": 0.04,
+    "2019": -0.0042,
+    "2020": 0.0607,
+    "2021": 0.0058
+   },
+   "skew": 0.317,
+   "kurt": 18.469,
+   "sr_per_period": 0.03458623705370762,
+   "n": 1492,
+   "sharpe_raw": 0.6612170077934462,
+   "max_dd_raw": 0.047301029112768456,
+   "ann_return_raw": 0.02611700859035726,
+   "class_pnl": {
+    "equity": -0.001,
+    "bond": 0.0339,
+    "fx": -0.0073,
+    "metal": 0.0071,
+    "energy": 0.02,
+    "crypto": 0.0558
+   },
+   "top_class_share": 0.514,
+   "corr_long_only": 0.242,
+   "max_gross_held": 2.639,
+   "cost_x2": {
+    "ann_return": 0.0205,
+    "sharpe": 0.523
+   },
+   "fragile": false,
+   "concentrated": false
+  },
+  "T2_32_128": {
+   "start": "2017-12-01",
+   "end": "2021-12-31",
+   "days": 1492,
+   "ann_return": 0.0196,
+   "ann_vol": 0.0409,
+   "sharpe": 0.495,
+   "sortino": 0.597,
+   "max_dd": 0.0433,
+   "max_dd_days": 667,
+   "yearly": {
+    "2017": 0.001,
+    "2018": 0.0263,
+    "2019": -0.015,
+    "2020": 0.0575,
+    "2021": 0.0116
+   },
+   "skew": -0.488,
+   "kurt": 11.011,
+   "sr_per_period": 0.02589457306874126,
+   "n": 1492,
+   "sharpe_raw": 0.495050447263571,
+   "max_dd_raw": 0.043251863609147456,
+   "ann_return_raw": 0.019586462514885605,
+   "class_pnl": {
+    "equity": 0.0066,
+    "bond": 0.0316,
+    "fx": -0.0045,
+    "metal": 0.0164,
+    "energy": 0.0124,
+    "crypto": 0.0202
+   },
+   "top_class_share": 0.383,
+   "corr_long_only": 0.369,
+   "max_gross_held": 2.682,
+   "cost_x2": {
+    "ann_return": 0.0152,
+    "sharpe": 0.389
+   },
+   "fragile": false,
+   "concentrated": false
+  },
+  "T2_64_256": {
+   "start": "2017-12-01",
+   "end": "2021-12-31",
+   "days": 1492,
+   "ann_return": 0.0066,
+   "ann_vol": 0.041,
+   "sharpe": 0.181,
+   "sortino": 0.209,
+   "max_dd": 0.0992,
+   "max_dd_days": 1103,
+   "yearly": {
+    "2017": 0.0095,
+    "2018": -0.023,
+    "2019": -0.0205,
+    "2020": 0.0685,
+    "2021": -0.0049
+   },
+   "skew": -0.776,
+   "kurt": 10.508,
+   "sr_per_period": 0.009493086141853752,
+   "n": 1492,
+   "sharpe_raw": 0.18148808740582778,
+   "max_dd_raw": 0.09922735184741682,
+   "ann_return_raw": 0.006617784919008329,
+   "class_pnl": {
+    "equity": 0.0022,
+    "bond": 0.006,
+    "fx": -0.0128,
+    "metal": 0.0107,
+    "energy": -0.002,
+    "crypto": 0.0263
+   },
+   "top_class_share": 0.865,
+   "corr_long_only": 0.474,
+   "max_gross_held": 2.967,
+   "cost_x2": {
+    "ann_return": 0.0027,
+    "sharpe": 0.087
+   },
+   "fragile": false,
+   "concentrated": true
+  },
+  "T3_N50": {
+   "start": "2017-12-01",
+   "end": "2021-12-31",
+   "days": 1492,
+   "ann_return": 0.0306,
+   "ann_vol": 0.0422,
+   "sharpe": 0.735,
+   "sortino": 0.955,
+   "max_dd": 0.0524,
+   "max_dd_days": 329,
+   "yearly": {
+    "2017": 0.0083,
+    "2018": 0.0427,
+    "2019": 0.0068,
+    "2020": 0.074,
+    "2021": -0.0053
+   },
+   "skew": 0.91,
+   "kurt": 22.636,
+   "sr_per_period": 0.038454479699485476,
+   "n": 1492,
+   "sharpe_raw": 0.7351697718275447,
+   "max_dd_raw": 0.052386272977314796,
+   "ann_return_raw": 0.030598683720899134,
+   "class_pnl": {
+    "equity": 0.0001,
+    "bond": 0.0303,
+    "fx": -0.006,
+    "metal": 0.016,
+    "energy": 0.0235,
+    "crypto": 0.0627
+   },
+   "top_class_share": 0.495,
+   "corr_long_only": 0.118,
+   "max_gross_held": 2.912,
+   "cost_x2": {
+    "ann_return": 0.0242,
+    "sharpe": 0.585
+   },
+   "fragile": false,
+   "concentrated": false
+  },
+  "T3_N100": {
+   "start": "2017-12-01",
+   "end": "2021-12-31",
+   "days": 1492,
+   "ann_return": 0.0137,
+   "ann_vol": 0.0414,
+   "sharpe": 0.349,
+   "sortino": 0.424,
+   "max_dd": 0.0498,
+   "max_dd_days": 490,
+   "yearly": {
+    "2017": -0.0058,
+    "2018": 0.0443,
+    "2019": -0.0083,
+    "2020": 0.0134,
+    "2021": 0.0131
+   },
+   "skew": 0.096,
+   "kurt": 16.881,
+   "sr_per_period": 0.018278149763254228,
+   "n": 1492,
+   "sharpe_raw": 0.34944025496881437,
+   "max_dd_raw": 0.049750346618876784,
+   "ann_return_raw": 0.013711885200956564,
+   "class_pnl": {
+    "equity": 0.0032,
+    "bond": 0.0285,
+    "fx": -0.0069,
+    "metal": 0.0022,
+    "energy": 0.0089,
+    "crypto": 0.0232
+   },
+   "top_class_share": 0.482,
+   "corr_long_only": 0.241,
+   "max_gross_held": 2.877,
+   "cost_x2": {
+    "ann_return": 0.0092,
+    "sharpe": 0.24
+   },
+   "fragile": false,
+   "concentrated": false
+  },
+  "T4_blend": {
+   "start": "2017-12-01",
+   "end": "2021-12-31",
+   "days": 1492,
+   "ann_return": 0.0167,
+   "ann_vol": 0.0376,
+   "sharpe": 0.459,
+   "sortino": 0.537,
+   "max_dd": 0.0464,
+   "max_dd_days": 770,
+   "yearly": {
+    "2017": 0.0047,
+    "2018": 0.0165,
+    "2019": -0.0138,
+    "2020": 0.0626,
+    "2021": -0.0003
+   },
+   "skew": -0.287,
+   "kurt": 16.387,
+   "sr_per_period": 0.0240149441798147,
+   "n": 1492,
+   "sharpe_raw": 0.45911584738882383,
+   "max_dd_raw": 0.0464307759330459,
+   "ann_return_raw": 0.016693019286074806,
+   "class_pnl": {
+    "equity": 0.002,
+    "bond": 0.015,
+    "fx": -0.0042,
+    "metal": 0.0177,
+    "energy": 0.0074,
+    "crypto": 0.0326
+   },
+   "top_class_share": 0.463,
+   "corr_long_only": 0.362,
+   "max_gross_held": 2.436,
+   "cost_x2": {
+    "ann_return": 0.0093,
+    "sharpe": 0.263
+   },
+   "fragile": false,
+   "concentrated": false
+  },
+  "T5_L126": {
+   "start": "2017-12-01",
+   "end": "2021-12-31",
+   "days": 1492,
+   "ann_return": -0.0113,
+   "ann_vol": 0.0168,
+   "sharpe": -0.67,
+   "sortino": -0.783,
+   "max_dd": 0.0677,
+   "max_dd_days": 1429,
+   "yearly": {
+    "2017": 0.0012,
+    "2018": -0.0334,
+    "2019": 0.004,
+    "2020": -0.0235,
+    "2021": 0.006
+   },
+   "skew": -0.451,
+   "kurt": 7.255,
+   "sr_per_period": -0.03504633464594863,
+   "n": 1492,
+   "sharpe_raw": -0.6700131180138831,
+   "max_dd_raw": 0.06769852859384795,
+   "ann_return_raw": -0.011333801151897416,
+   "class_pnl": {
+    "bond": -0.0209,
+    "fx": -0.0251
+   },
+   "top_class_share": null,
+   "corr_long_only": 0.132,
+   "max_gross_held": 4.487,
+   "cost_x2": {
+    "ann_return": -0.0201,
+    "sharpe": -1.148
+   },
+   "fragile": true,
+   "concentrated": false
+  },
+  "T5_L252": {
+   "start": "2017-12-01",
+   "end": "2021-12-31",
+   "days": 1492,
+   "ann_return": -0.0218,
+   "ann_vol": 0.0169,
+   "sharpe": -1.3,
+   "sortino": -1.491,
+   "max_dd": 0.0968,
+   "max_dd_days": 857,
+   "yearly": {
+    "2017": 0.0,
+    "2018": -0.0074,
+    "2019": -0.0063,
+    "2020": -0.0137,
+    "2021": -0.0606
+   },
+   "skew": -0.596,
+   "kurt": 7.747,
+   "sr_per_period": -0.06797761596801177,
+   "n": 1492,
+   "sharpe_raw": -1.2995908099948197,
+   "max_dd_raw": 0.09683323955981638,
+   "ann_return_raw": -0.021814279291015426,
+   "class_pnl": {
+    "bond": -0.0688,
+    "fx": -0.0206
+   },
+   "top_class_share": null,
+   "corr_long_only": 0.063,
+   "max_gross_held": 4.404,
+   "cost_x2": {
+    "ann_return": -0.0293,
+    "sharpe": -1.675
+   },
+   "fragile": true,
+   "concentrated": false
+  }
+ }
+}

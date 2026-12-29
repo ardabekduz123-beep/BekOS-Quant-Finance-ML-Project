@@ -1,0 +1,25 @@
+# Local secrets and environments
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+
+# Graphify machine paths, temporary extraction and caches
+graphify-out/.graphify_*
+graphify-out/.needs_update
+graphify-out/cache/
+graphify-out/manifest.json
+.graphify_cache/
+.local/
+
+# Market data (never commit/share; source terms)
+data/
+.venv-kronos/
+site/
+
+# Personal exports and bundled data packages (chat logs, licensed bars)
+*.zip
+
+# Machine-local assistant settings
+.claude/settings.local.json

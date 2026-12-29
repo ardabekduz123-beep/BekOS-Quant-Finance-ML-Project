@@ -1,0 +1,559 @@
+{
+ "spread": 5.224283912808503e-05,
+ "levels": [
+  500.0,
+  1000.0,
+  1250.0,
+  1500.0,
+  2000.0,
+  2500.0
+ ],
+ "results": {
+  "all|BASE": {
+   "attempt": {
+    "p_pass": 0.5892,
+    "p_burn": 0.4108,
+    "near_then_burn": 0.0328,
+    "pass_days_p50": 54
+   },
+   "m12": {
+    "net_mean": 16237,
+    "net_p50": 14192,
+    "net_p10": -948,
+    "p_net_le_0": 0.123,
+    "first_cash_months_p50": 4.7,
+    "challenges": 4.13,
+    "funded_burned": 1.67
+   },
+   "m24": {
+    "net_mean": 38773,
+    "net_p50": 37025,
+    "net_p10": 12151,
+    "p_net_le_0": 0.013,
+    "first_cash_months_p50": 5.0,
+    "challenges": 4.13,
+    "funded_burned": 1.67
+   }
+  },
+  "all|T1": {
+   "attempt": {
+    "p_pass": 0.6086,
+    "p_burn": 0.3914,
+    "near_then_burn": 0.023,
+    "pass_days_p50": 56
+   },
+   "m12": {
+    "net_mean": 16694,
+    "net_p50": 14774,
+    "net_p10": -386,
+    "p_net_le_0": 0.11,
+    "first_cash_months_p50": 4.7,
+    "challenges": 4.05,
+    "funded_burned": 1.68
+   },
+   "m24": {
+    "net_mean": 39621,
+    "net_p50": 37876,
+    "net_p10": 13152,
+    "p_net_le_0": 0.009,
+    "first_cash_months_p50": 5.0,
+    "challenges": 4.05,
+    "funded_burned": 1.68
+   }
+  },
+  "all|T2": {
+   "attempt": {
+    "p_pass": 0.61,
+    "p_burn": 0.39,
+    "near_then_burn": 0.0177,
+    "pass_days_p50": 57
+   },
+   "m12": {
+    "net_mean": 16604,
+    "net_p50": 14590,
+    "net_p10": -357,
+    "p_net_le_0": 0.109,
+    "first_cash_months_p50": 4.7,
+    "challenges": 4.03,
+    "funded_burned": 1.68
+   },
+   "m24": {
+    "net_mean": 39440,
+    "net_p50": 37555,
+    "net_p10": 13145,
+    "p_net_le_0": 0.01,
+    "first_cash_months_p50": 5.0,
+    "challenges": 4.03,
+    "funded_burned": 1.68
+   }
+  },
+  "all|P2": {
+   "attempt": {
+    "p_pass": 0.6536,
+    "p_burn": 0.3464,
+    "near_then_burn": 0.0273,
+    "pass_days_p50": 70
+   },
+   "m12": {
+    "net_mean": 15007,
+    "net_p50": 12823,
+    "net_p10": -948,
+    "p_net_le_0": 0.137,
+    "first_cash_months_p50": 5.1,
+    "challenges": 3.6,
+    "funded_burned": 1.56
+   },
+   "m24": {
+    "net_mean": 36657,
+    "net_p50": 34623,
+    "net_p10": 10744,
+    "p_net_le_0": 0.014,
+    "first_cash_months_p50": 5.6,
+    "challenges": 3.6,
+    "funded_burned": 1.56
+   }
+  },
+  "all|D1": {
+   "attempt": {
+    "p_pass": 0.6197,
+    "p_burn": 0.3803,
+    "near_then_burn": 0.0315,
+    "pass_days_p50": 60
+   },
+   "m12": {
+    "net_mean": 14768,
+    "net_p50": 12477,
+    "net_p10": -948,
+    "p_net_le_0": 0.169,
+    "first_cash_months_p50": 5.0,
+    "challenges": 3.73,
+    "funded_burned": 1.54
+   },
+   "m24": {
+    "net_mean": 36022,
+    "net_p50": 33908,
+    "net_p10": 8817,
+    "p_net_le_0": 0.026,
+    "first_cash_months_p50": 5.7,
+    "challenges": 3.73,
+    "funded_burned": 1.54
+   }
+  },
+  "all|CONST_2": {
+   "attempt": {
+    "p_pass": 0.6468,
+    "p_burn": 0.3532,
+    "near_then_burn": 0.0289,
+    "pass_days_p50": 72
+   },
+   "m12": {
+    "net_mean": 13995,
+    "net_p50": 11588,
+    "net_p10": -948,
+    "p_net_le_0": 0.176,
+    "first_cash_months_p50": 5.3,
+    "challenges": 3.53,
+    "funded_burned": 1.47
+   },
+   "m24": {
+    "net_mean": 34662,
+    "net_p50": 32411,
+    "net_p10": 8536,
+    "p_net_le_0": 0.023,
+    "first_cash_months_p50": 6.0,
+    "challenges": 3.53,
+    "funded_burned": 1.47
+   }
+  },
+  "all|CONST_1.5": {
+   "attempt": {
+    "p_pass": 0.7489,
+    "p_burn": 0.2511,
+    "near_then_burn": 0.0187,
+    "pass_days_p50": 103
+   },
+   "m12": {
+    "net_mean": 11453,
+    "net_p50": 8304,
+    "net_p10": -948,
+    "p_net_le_0": 0.248,
+    "first_cash_months_p50": 6.2,
+    "challenges": 2.84,
+    "funded_burned": 1.28
+   },
+   "m24": {
+    "net_mean": 30106,
+    "net_p50": 27413,
+    "net_p10": 4506,
+    "p_net_le_0": 0.044,
+    "first_cash_months_p50": 7.3,
+    "challenges": 2.84,
+    "funded_burned": 1.28
+   }
+  },
+  "2011_2018|BASE": {
+   "attempt": {
+    "p_pass": 0.5495,
+    "p_burn": 0.4505,
+    "near_then_burn": 0.0342,
+    "pass_days_p50": 59
+   },
+   "m12": {
+    "net_mean": 12626,
+    "net_p50": 10558,
+    "net_p10": -1422,
+    "p_net_le_0": 0.176,
+    "first_cash_months_p50": 5.0,
+    "challenges": 4.43,
+    "funded_burned": 1.73
+   },
+   "m24": {
+    "net_mean": 30783,
+    "net_p50": 28745,
+    "net_p10": 7198,
+    "p_net_le_0": 0.029,
+    "first_cash_months_p50": 5.7,
+    "challenges": 4.43,
+    "funded_burned": 1.73
+   }
+  },
+  "2011_2018|T1": {
+   "attempt": {
+    "p_pass": 0.572,
+    "p_burn": 0.428,
+    "near_then_burn": 0.0272,
+    "pass_days_p50": 60
+   },
+   "m12": {
+    "net_mean": 13013,
+    "net_p50": 10915,
+    "net_p10": -1422,
+    "p_net_le_0": 0.156,
+    "first_cash_months_p50": 5.0,
+    "challenges": 4.34,
+    "funded_burned": 1.76
+   },
+   "m24": {
+    "net_mean": 31636,
+    "net_p50": 29698,
+    "net_p10": 8284,
+    "p_net_le_0": 0.021,
+    "first_cash_months_p50": 5.5,
+    "challenges": 4.34,
+    "funded_burned": 1.76
+   }
+  },
+  "2011_2018|T2": {
+   "attempt": {
+    "p_pass": 0.5783,
+    "p_burn": 0.4217,
+    "near_then_burn": 0.0197,
+    "pass_days_p50": 62
+   },
+   "m12": {
+    "net_mean": 13078,
+    "net_p50": 10961,
+    "net_p10": -1422,
+    "p_net_le_0": 0.153,
+    "first_cash_months_p50": 5.0,
+    "challenges": 4.29,
+    "funded_burned": 1.75
+   },
+   "m24": {
+    "net_mean": 31721,
+    "net_p50": 29935,
+    "net_p10": 8633,
+    "p_net_le_0": 0.022,
+    "first_cash_months_p50": 5.5,
+    "challenges": 4.29,
+    "funded_burned": 1.75
+   }
+  },
+  "2011_2018|P2": {
+   "attempt": {
+    "p_pass": 0.6165,
+    "p_burn": 0.3835,
+    "near_then_burn": 0.0288,
+    "pass_days_p50": 76
+   },
+   "m12": {
+    "net_mean": 11658,
+    "net_p50": 9225,
+    "net_p10": -1422,
+    "p_net_le_0": 0.2,
+    "first_cash_months_p50": 5.4,
+    "challenges": 3.82,
+    "funded_burned": 1.6
+   },
+   "m24": {
+    "net_mean": 29157,
+    "net_p50": 27065,
+    "net_p10": 6090,
+    "p_net_le_0": 0.032,
+    "first_cash_months_p50": 6.2,
+    "challenges": 3.82,
+    "funded_burned": 1.6
+   }
+  },
+  "2011_2018|D1": {
+   "attempt": {
+    "p_pass": 0.5603,
+    "p_burn": 0.4397,
+    "near_then_burn": 0.0366,
+    "pass_days_p50": 64
+   },
+   "m12": {
+    "net_mean": 11197,
+    "net_p50": 8577,
+    "net_p10": -1422,
+    "p_net_le_0": 0.236,
+    "first_cash_months_p50": 5.3,
+    "challenges": 4.03,
+    "funded_burned": 1.57
+   },
+   "m24": {
+    "net_mean": 28047,
+    "net_p50": 25739,
+    "net_p10": 4486,
+    "p_net_le_0": 0.048,
+    "first_cash_months_p50": 6.3,
+    "challenges": 4.03,
+    "funded_burned": 1.57
+   }
+  },
+  "2011_2018|CONST_2": {
+   "attempt": {
+    "p_pass": 0.6026,
+    "p_burn": 0.3974,
+    "near_then_burn": 0.0396,
+    "pass_days_p50": 78
+   },
+   "m12": {
+    "net_mean": 10672,
+    "net_p50": 7953,
+    "net_p10": -1422,
+    "p_net_le_0": 0.243,
+    "first_cash_months_p50": 5.6,
+    "challenges": 3.75,
+    "funded_burned": 1.5
+   },
+   "m24": {
+    "net_mean": 27106,
+    "net_p50": 24821,
+    "net_p10": 4112,
+    "p_net_le_0": 0.048,
+    "first_cash_months_p50": 6.6,
+    "challenges": 3.75,
+    "funded_burned": 1.5
+   }
+  },
+  "2011_2018|CONST_1.5": {
+   "attempt": {
+    "p_pass": 0.7057,
+    "p_burn": 0.2943,
+    "near_then_burn": 0.0226,
+    "pass_days_p50": 112
+   },
+   "m12": {
+    "net_mean": 8768,
+    "net_p50": 5257,
+    "net_p10": -948,
+    "p_net_le_0": 0.322,
+    "first_cash_months_p50": 6.3,
+    "challenges": 2.97,
+    "funded_burned": 1.28
+   },
+   "m24": {
+    "net_mean": 23429,
+    "net_p50": 20651,
+    "net_p10": 1737,
+    "p_net_le_0": 0.073,
+    "first_cash_months_p50": 8.0,
+    "challenges": 2.97,
+    "funded_burned": 1.28
+   }
+  },
+  "2019_2026|BASE": {
+   "attempt": {
+    "p_pass": 0.639,
+    "p_burn": 0.361,
+    "near_then_burn": 0.0277,
+    "pass_days_p50": 52
+   },
+   "m12": {
+    "net_mean": 19891,
+    "net_p50": 17858,
+    "net_p10": 1157,
+    "p_net_le_0": 0.082,
+    "first_cash_months_p50": 4.3,
+    "challenges": 3.87,
+    "funded_burned": 1.57
+   },
+   "m24": {
+    "net_mean": 47164,
+    "net_p50": 45788,
+    "net_p10": 17364,
+    "p_net_le_0": 0.007,
+    "first_cash_months_p50": 4.5,
+    "challenges": 3.87,
+    "funded_burned": 1.57
+   }
+  },
+  "2019_2026|T1": {
+   "attempt": {
+    "p_pass": 0.6569,
+    "p_burn": 0.3431,
+    "near_then_burn": 0.0174,
+    "pass_days_p50": 52
+   },
+   "m12": {
+    "net_mean": 20156,
+    "net_p50": 18266,
+    "net_p10": 1617,
+    "p_net_le_0": 0.072,
+    "first_cash_months_p50": 4.3,
+    "challenges": 3.81,
+    "funded_burned": 1.59
+   },
+   "m24": {
+    "net_mean": 47665,
+    "net_p50": 46203,
+    "net_p10": 18092,
+    "p_net_le_0": 0.006,
+    "first_cash_months_p50": 4.5,
+    "challenges": 3.81,
+    "funded_burned": 1.59
+   }
+  },
+  "2019_2026|T2": {
+   "attempt": {
+    "p_pass": 0.6565,
+    "p_burn": 0.3435,
+    "near_then_burn": 0.0139,
+    "pass_days_p50": 53
+   },
+   "m12": {
+    "net_mean": 20056,
+    "net_p50": 18213,
+    "net_p10": 1477,
+    "p_net_le_0": 0.074,
+    "first_cash_months_p50": 4.3,
+    "challenges": 3.79,
+    "funded_burned": 1.59
+   },
+   "m24": {
+    "net_mean": 47472,
+    "net_p50": 45895,
+    "net_p10": 17769,
+    "p_net_le_0": 0.006,
+    "first_cash_months_p50": 4.5,
+    "challenges": 3.79,
+    "funded_burned": 1.59
+   }
+  },
+  "2019_2026|P2": {
+   "attempt": {
+    "p_pass": 0.7026,
+    "p_burn": 0.2974,
+    "near_then_burn": 0.0225,
+    "pass_days_p50": 66
+   },
+   "m12": {
+    "net_mean": 18296,
+    "net_p50": 16098,
+    "net_p10": -167,
+    "p_net_le_0": 0.103,
+    "first_cash_months_p50": 4.8,
+    "challenges": 3.41,
+    "funded_burned": 1.48
+   },
+   "m24": {
+    "net_mean": 44468,
+    "net_p50": 42832,
+    "net_p10": 15075,
+    "p_net_le_0": 0.009,
+    "first_cash_months_p50": 5.1,
+    "challenges": 3.41,
+    "funded_burned": 1.48
+   }
+  },
+  "2019_2026|D1": {
+   "attempt": {
+    "p_pass": 0.6851,
+    "p_burn": 0.3149,
+    "near_then_burn": 0.0266,
+    "pass_days_p50": 56
+   },
+   "m12": {
+    "net_mean": 18501,
+    "net_p50": 16182,
+    "net_p10": -900,
+    "p_net_le_0": 0.121,
+    "first_cash_months_p50": 4.5,
+    "challenges": 3.46,
+    "funded_burned": 1.48
+   },
+   "m24": {
+    "net_mean": 44483,
+    "net_p50": 42973,
+    "net_p10": 13905,
+    "p_net_le_0": 0.014,
+    "first_cash_months_p50": 5.0,
+    "challenges": 3.46,
+    "funded_burned": 1.48
+   }
+  },
+  "2019_2026|CONST_2": {
+   "attempt": {
+    "p_pass": 0.6903,
+    "p_burn": 0.3097,
+    "near_then_burn": 0.0198,
+    "pass_days_p50": 68
+   },
+   "m12": {
+    "net_mean": 17398,
+    "net_p50": 15091,
+    "net_p10": -948,
+    "p_net_le_0": 0.126,
+    "first_cash_months_p50": 5.0,
+    "challenges": 3.31,
+    "funded_burned": 1.43
+   },
+   "m24": {
+    "net_mean": 42714,
+    "net_p50": 41005,
+    "net_p10": 12999,
+    "p_net_le_0": 0.012,
+    "first_cash_months_p50": 5.4,
+    "challenges": 3.31,
+    "funded_burned": 1.43
+   }
+  },
+  "2019_2026|CONST_1.5": {
+   "attempt": {
+    "p_pass": 0.7856,
+    "p_burn": 0.2144,
+    "near_then_burn": 0.0159,
+    "pass_days_p50": 99
+   },
+   "m12": {
+    "net_mean": 14066,
+    "net_p50": 10952,
+    "net_p10": -948,
+    "p_net_le_0": 0.21,
+    "first_cash_months_p50": 5.9,
+    "challenges": 2.72,
+    "funded_burned": 1.23
+   },
+   "m24": {
+    "net_mean": 36901,
+    "net_p50": 34588,
+    "net_p10": 7737,
+    "p_net_le_0": 0.029,
+    "first_cash_months_p50": 6.8,
+    "challenges": 2.72,
+    "funded_burned": 1.23
+   }
+  }
+ }
+}

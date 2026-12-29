@@ -1,0 +1,199 @@
+{
+ "period": "train",
+ "utc": "20261130T093703Z",
+ "data": "data\\derived\\lse_mnq_m5_lab_input_2019-05_2026-11.csv",
+ "data_sha": "93df03d02ec9941c",
+ "code": {
+  "bekos/intramom.py": "9380d3f62b895113",
+  "bekos/openfade.py": "d6917af80bae8974",
+  "tools/run_v6.py": "d890f702b49ce762",
+  "bekos/macro/report.py": "df2041eb7c34c1d5"
+ },
+ "rolls": [
+  "2022-09-12 18:00:00-04:00",
+  "2022-12-12 18:00:00-05:00",
+  "2023-03-13 18:00:00-04:00",
+  "2023-06-12 18:00:00-04:00",
+  "2023-09-11 18:00:00-04:00",
+  "2023-12-12 18:00:00-05:00",
+  "2024-03-11 18:00:00-04:00",
+  "2024-06-17 18:00:00-04:00",
+  "2024-09-16 18:00:00-04:00",
+  "2024-12-17 18:00:00-05:00",
+  "2025-03-20 18:00:00-04:00",
+  "2025-06-16 18:00:00-04:00",
+  "2025-09-16 18:00:00-04:00",
+  "2025-12-16 18:00:00-05:00",
+  "2026-03-17 18:00:00-04:00",
+  "2026-06-15 18:00:00-04:00",
+  "2026-09-15 18:00:00-04:00"
+ ],
+ "results": {
+  "F_k10_A": {
+   "start": "2019-05-06",
+   "end": "2022-12-30",
+   "days": 912,
+   "ann_return": -0.1203,
+   "ann_vol": 0.1031,
+   "sharpe": -1.191,
+   "sortino": -1.104,
+   "max_dd": 0.3867,
+   "max_dd_days": 856,
+   "yearly": {
+    "2019": -0.0421,
+    "2020": -0.2185,
+    "2021": -0.0587,
+    "2022": -0.1113
+   },
+   "skew": -0.412,
+   "kurt": 10.259,
+   "sr_per_period": -0.07536124772484264,
+   "n": 912,
+   "sharpe_raw": -1.1908654540761974,
+   "max_dd_raw": 0.38672091699655764,
+   "ann_return_raw": -0.12028134409429614,
+   "cost_x2": {
+    "ann_return": -0.1299,
+    "sharpe": -1.295
+   },
+   "active_days": 255,
+   "hit_rate": 0.416,
+   "corr_n2": -0.291
+  },
+  "F_k10_B": {
+   "start": "2019-05-06",
+   "end": "2022-12-30",
+   "days": 912,
+   "ann_return": -0.0587,
+   "ann_vol": 0.0778,
+   "sharpe": -0.739,
+   "sortino": -0.722,
+   "max_dd": 0.2566,
+   "max_dd_days": 697,
+   "yearly": {
+    "2019": -0.0321,
+    "2020": -0.0755,
+    "2021": -0.0835,
+    "2022": -0.0224
+   },
+   "skew": 1.527,
+   "kurt": 20.644,
+   "sr_per_period": -0.046763889483740675,
+   "n": 912,
+   "sharpe_raw": -0.7389673362064845,
+   "max_dd_raw": 0.2565824838873202,
+   "ann_return_raw": -0.0586998638439733,
+   "cost_x2": {
+    "ann_return": -0.0689,
+    "sharpe": -0.879
+   },
+   "active_days": 255,
+   "hit_rate": 0.4,
+   "corr_n2": -0.257
+  },
+  "F_k15_A": {
+   "start": "2019-05-06",
+   "end": "2022-12-30",
+   "days": 912,
+   "ann_return": -0.0901,
+   "ann_vol": 0.0861,
+   "sharpe": -1.054,
+   "sortino": -0.709,
+   "max_dd": 0.3289,
+   "max_dd_days": 850,
+   "yearly": {
+    "2019": -0.0237,
+    "2020": -0.1872,
+    "2021": -0.0354,
+    "2022": -0.0745
+   },
+   "skew": -0.758,
+   "kurt": 18.463,
+   "sr_per_period": -0.0666768589173507,
+   "n": 912,
+   "sharpe_raw": -1.0536339334627332,
+   "max_dd_raw": 0.32890858429739456,
+   "ann_return_raw": -0.09008540989911396,
+   "cost_x2": {
+    "ann_return": -0.0949,
+    "sharpe": -1.112
+   },
+   "active_days": 123,
+   "hit_rate": 0.39,
+   "corr_n2": -0.196
+  },
+  "F_k15_B": {
+   "start": "2019-05-06",
+   "end": "2022-12-30",
+   "days": 912,
+   "ann_return": -0.0259,
+   "ann_vol": 0.0648,
+   "sharpe": -0.372,
+   "sortino": -0.28,
+   "max_dd": 0.205,
+   "max_dd_days": 696,
+   "yearly": {
+    "2019": -0.0245,
+    "2020": -0.0105,
+    "2021": -0.0455,
+    "2022": -0.0137
+   },
+   "skew": 2.543,
+   "kurt": 37.365,
+   "sr_per_period": -0.02356210930625248,
+   "n": 912,
+   "sharpe_raw": -0.37233064532626736,
+   "max_dd_raw": 0.20500616379491565,
+   "ann_return_raw": -0.025853971963772926,
+   "cost_x2": {
+    "ann_return": -0.0309,
+    "sharpe": -0.453
+   },
+   "active_days": 123,
+   "hit_rate": 0.374,
+   "corr_n2": -0.181
+  }
+ },
+ "selection": {
+  "F_k10_A": {
+   "gates": {
+    "sharpe": false,
+    "net": false,
+    "max_dd": false,
+    "neg_years": false,
+    "corr_n2": true
+   },
+   "passed": false
+  },
+  "F_k10_B": {
+   "gates": {
+    "sharpe": false,
+    "net": false,
+    "max_dd": false,
+    "neg_years": false,
+    "corr_n2": true
+   },
+   "passed": false
+  },
+  "F_k15_A": {
+   "gates": {
+    "sharpe": false,
+    "net": false,
+    "max_dd": false,
+    "neg_years": false,
+    "corr_n2": true
+   },
+   "passed": false
+  },
+  "F_k15_B": {
+   "gates": {
+    "sharpe": false,
+    "net": false,
+    "max_dd": true,
+    "neg_years": false,
+    "corr_n2": true
+   },
+   "passed": false
+  }
+ }
+}
