@@ -83,8 +83,26 @@ Sharpe, getirinin oynaklığa oranıdır; yüksek olması iyidir.
 | ONR MR | 2011–2016 | Kâr faktörü 0,98 / 1,03 | Çıkarıldı |
 | Sigma Band | 2011–2026 | 12 ay ort. 16.237 → 23.826 $, 2011–2018 kanıtı zayıf | Plana alınmadı |
 
-## 5. Bu rakamlar neden iyimser olabilir?
+## 5. Makas ölçümü
+
+Kaynak: FTMO'nun [halka açık fiyat sayfası](https://ftmo.com/en/symbols/), US100.cash. Hesap kullanılmadı.
+
+| Tarih | New York saati | Fiyat sayısı | Makas (puan) |
+|---|---|---|---|
+| 23 Aralık 2026 | 14:08–14:10 | 114 | hep 1,45 |
+| 29 Aralık 2026 | 09:30–09:40 | ölçülmedi | yok |
+| 29 Aralık 2026 | 09:40–09:55 dilimleri | 2.953 | hep 1,45 |
+| 29 Aralık 2026 | 10:00–10:25 dilimleri | 4.744 | hep 1,45 |
+
+- 29 Aralık'ta kayıt geç başladı; OCEB'in 09:35 giriş anı ölçülmedi.
+- Simülasyonlarda kullanılan makas da 1,45 puan. Ölçülen saatler için bu varsayım değişmedi.
+- Makasın hiç değişmemesi, sayfanın sabit makas gösterdiği anlamına gelebilir. Sınav hesabındaki makasla aynı olduğu doğrulanmadı.
+- İki ölçüm de tatil dönemine denk geldi.
+
+29 Aralık verisi: [sonuç dosyası](../experiments/results/ftmo_us100_spread_2026-12-29.json).
+
+## 6. Bu rakamlar neden iyimser olabilir?
 
 - Stratejiler geçmişe bakılarak seçildi ve çok sayıda fikir denendi.
-- Açılıştaki makas, emir kayması ve gecikme gerçek hesapta ölçülmedi.
+- 09:30–09:40 arasındaki makas ölçülmedi. Makas, emir kayması ve gecikme gerçek hesapta da ölçülmedi.
 - Rastgele yollar geçmiş günlerden kuruluyor; geçmişte görülmeyen bir piyasa bunlarda yok.

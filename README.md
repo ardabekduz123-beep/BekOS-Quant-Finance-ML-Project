@@ -73,7 +73,7 @@ FTMO 2-Step 100K Swing simülasyonu, 2011–2026 günlerinden 10.000 rastgele yo
 
 - Güncel planda 24 ayda ortalama dört sınav ücreti ödeniyor. Yani hesap yakmak simülasyonun olağan parçası.
 - T2'nin etkisi küçük ve önceden yazılan ölçütün tamamını geçmedi. Maliyeti düşük olduğu için seçildi.
-- 1,45 puan, tek bir sakin öğleden sonrada ölçüldü. New York açılışındaki makas henüz ölçülmedi.
+- Makas FTMO'nun halka açık sayfasında iki gün ölçüldü (23 ve 29 Aralık) ve hep 1,45 puan çıktı. OCEB'in işleme girdiği 09:35 henüz ölçülmedi ([ayrıntı](docs/BACKTEST_RESULTS.md)).
 
 Bütün testler tek sayfada: **[Backtest sonuçları](docs/BACKTEST_RESULTS.md)**.
 
@@ -122,7 +122,7 @@ Fikirlerin bir kısmı akademik makalelerden geldi. Örnekler: Tokyo fixing ([ar
 - Yeniden kurulan modeller, resmi sonuçlarla karşılaştırılabilen dönemlerde toplam kârda ±%4 içinde kaldı.
 - ORB MR'de gerçekte açılamayacak kadar yüksek kaldıraç bulundu. 15× tavan eklenince en kötü gün −7.936 $'dan −4.038 $'a indi.
 - Sigma Band adayı simülasyonu iyileştirdi. Eski dönem kanıtı zayıf olduğu için plana alınmadı.
-- US100 makası FTMO'nun halka açık sayfasında ilk kez ölçüldü: 1,45 puan.
+- US100 makası FTMO'nun halka açık sayfasında ölçüldü: 23 Aralık öğleden sonra ve 29 Aralık 09:40–10:32 (New York) arasında 1,45 puan.
 
 ### 5. MT5 botu (25 Aralık, kodu paylaşılmıyor)
 
@@ -132,14 +132,14 @@ Fikirlerin bir kısmı akademik makalelerden geldi. Örnekler: Tokyo fixing ([ar
 
 ## Bilinen sınırlar
 
-- Açılıştaki makas, emir kayması ve gecikme gerçek hesapta ölçülmedi.
+- Açılışın ilk 10 dakikasındaki makas ölçülmedi. Makas, emir kayması ve gecikme gerçek hesapta da ölçülmedi.
 - 2011–2018 sonuçları yeniden kurulan modellere dayanıyor. Bu dönem resmi sonuçlarla gün gün karşılaştırılmadı.
 - Stratejiler ve kurallar geçmişe bakılarak seçildi; gelecekteki sonuç daha zayıf olabilir.
 - Stratejilerin prop hesapta kullanım izni netleşmedi.
 
 ## Sıradaki adımlar
 
-1. New York açılışındaki makası ölçmek.
+1. New York 09:30–09:40 arasındaki makası ölçmek.
 2. FTMO'nun ücretsiz denemesinde botu birkaç gün yalnız kayıt modunda çalıştırmak.
 3. Kayıtlar simülasyonla uyuşursa demo emir moduna geçmek.
 
