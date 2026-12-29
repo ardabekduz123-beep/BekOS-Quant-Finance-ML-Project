@@ -19,7 +19,7 @@ BekOS, gün içi alım satım stratejilerini gerçekçi maliyetlerle sınayan bi
 | Kaldıraç tavanı | 15× |
 | T2 | Sınavda hedefe kalandan fazlası riske atılmaz |
 
-**Stratejilerin kaynağı:** OCEB ve ORB MR bu projenin buluşu değildir. Üçüncü tarafa ait, kapalı kaynaklı stratejilerdir. Bu yüzden **kodları, ayrıntılı kuralları ve onları çalıştıran bot bu repoda yer almaz**; yalnızca toplu test sonuçları paylaşılır.
+**Stratejilerin kaynağı:** OCEB ve ORB MR. Şu an için kapalı kaynaklı stratejilerdir. Bu yüzden **kodları, ayrıntılı kuralları ve onları çalıştıran bot bu repoda yer almaz**; yalnızca toplu test sonuçları paylaşılır.
 
 ## Yöntem: SMC/ICT değil, oynaklık ve fiyat hareketi
 
