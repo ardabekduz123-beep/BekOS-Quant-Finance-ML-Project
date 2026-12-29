@@ -1,4 +1,4 @@
-# BekOS
+# BekOS Quant Finance ML Project
 
 BekOS, gün içi alım satım stratejilerini gerçekçi maliyetlerle sınayan bir araştırma projesidir. Kasım 2026'da altın (XAUUSD) ile başladı. Bugün Nasdaq 100 (US100) üzerinde iki stratejili bir plana ve bu planı MetaTrader 5'te (MT5) çalıştıracak bir bota ulaştı.
 
@@ -85,6 +85,8 @@ Bütün testler tek sayfada: **[Backtest sonuçları](docs/BACKTEST_RESULTS.md)*
 - Veri hattı, backtest motoru ve risk kontrolü yazıldı.
 - Altında üç ICT/SMC stratejisi, basit bir açılış kırılımıyla karşılaştırıldı. Hiçbiri onu geçemedi; kırılımın küçük avantajı da makas büyüyünce kayboldu ([kurallar](docs/A2_STRATEGY_RULES.md)).
 - Yerel çalışan, yalnız öneri üreten beş yapay zekâ ajanı denendi. İşlem veya risk yetkileri yok.
+
+**Makine öğrenmesi denemesi:** Hazır fiyat tahmin modeli Kronos, altındaki açılış kırılımına filtre olarak eklendi. Geliştirme dönemindeki getiriyi %6,4'ten −%2,0'ye düşürdüğü için kullanılmadı. Güncel planda makine öğrenmesi yok; kararları sabit kurallar veriyor.
 
 ### 2. Strateji arayışı (20 Kasım – 4 Aralık)
 
