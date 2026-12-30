@@ -93,16 +93,20 @@ Kaynak: FTMO'nun [halka açık fiyat sayfası](https://ftmo.com/en/symbols/), US
 | 29 Aralık 2026 | 09:30–09:40 | ölçülmedi | yok |
 | 29 Aralık 2026 | 09:40–09:55 dilimleri | 2.953 | hep 1,45 |
 | 29 Aralık 2026 | 10:00–10:25 dilimleri | 4.744 | hep 1,45 |
+| 30 Aralık 2026 | 09:30 dilimi (yalnız son 33 saniye) | 56 | hep 1,45 |
+| 30 Aralık 2026 | **09:35 dilimi (OCEB girişi)** | 714 | **hep 1,45** |
+| 30 Aralık 2026 | 09:40–09:55 dilimleri (kesintili) | 911 | hep 1,45 |
+| 30 Aralık 2026 | 10:00–10:25 dilimleri | 4.623 | hep 1,45 |
 
-- 29 Aralık'ta kayıt geç başladı; OCEB'in 09:35 giriş anı ölçülmedi.
+- 29 Aralık'ta kayıt geç başladı. 30 Aralık'ta 09:35 dilimi eksiksiz ölçüldü; 09:40–10:00 arasında ise fiyat akışı toplam yaklaşık 12 dakika kesildi.
 - Simülasyonlarda kullanılan makas da 1,45 puan. Ölçülen saatler için bu varsayım değişmedi.
 - Makasın hiç değişmemesi, sayfanın sabit makas gösterdiği anlamına gelebilir. Sınav hesabındaki makasla aynı olduğu doğrulanmadı.
-- İki ölçüm de tatil dönemine denk geldi.
+- Üç ölçüm de tatil dönemine denk geldi.
 
-29 Aralık verisi: [sonuç dosyası](../experiments/results/ftmo_us100_spread_2026-12-29.json).
+Veriler: [29 Aralık](../experiments/results/ftmo_us100_spread_2026-12-29.json), [30 Aralık](../experiments/results/ftmo_us100_spread_2026-12-30.json).
 
 ## 6. Bu rakamlar neden iyimser olabilir?
 
 - Stratejiler geçmişe bakılarak seçildi ve çok sayıda fikir denendi.
-- 09:30–09:40 arasındaki makas ölçülmedi. Makas, emir kayması ve gecikme gerçek hesapta da ölçülmedi.
+- Makas, emir kayması ve gecikme gerçek hesapta ölçülmedi. 09:30–09:34 arasındaki makas hiç ölçülmedi.
 - Rastgele yollar geçmiş günlerden kuruluyor; geçmişte görülmeyen bir piyasa bunlarda yok.
